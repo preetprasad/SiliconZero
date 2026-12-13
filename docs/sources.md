@@ -39,3 +39,10 @@ Public primary papers, project documentation and repositories consulted or ident
 
 - Farama Foundation, Gymnasium Env API: https://gymnasium.farama.org/main/api/env/ (reset/step semantics; accessed 2026-12-14).
 - Farama Foundation, custom environment guide: https://gymnasium.farama.org/main/tutorials/gymnasium_basics/environment_creation/ (seeding and observation copies; accessed 2026-12-14).
+
+## MVP 0.2 geometry references
+- GDSII format grammar and AREF/STRANS semantics: https://boolean.klaasholwerda.nl/interface/bnf/gdsformat.html (accessed 2026-12-14).
+- Calma array coordinate convention: https://ftp.artwork.com/gdsii/gdsii/page6.htm (accessed 2026-12-14).
+- Shapely predicate definitions: https://shapely.readthedocs.io/en/stable/predicates.html (accessed 2026-12-14).
+- gdstk units and precision: https://heitzmann.github.io/gdstk/gettingstarted.html (accessed 2026-12-14).
+These are implementation references, not evidence of industrial process accuracy or external interoperability.
