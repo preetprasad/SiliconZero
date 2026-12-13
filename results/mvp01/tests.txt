@@ -1,0 +1,4 @@
+......................................................                   [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_gym.py:3: could not import 'gymnasium': No module named 'gymnasium'
+54 passed, 1 skipped in 0.49s

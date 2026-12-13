@@ -1,0 +1,41 @@
+# Initial source register
+
+Public primary papers, project documentation and repositories consulted or identified in the survey; project README claims are not independent validation. Full implementation audit and license compatibility review are pending.
+
+| Source | URL | Use / caution |
+|---|---|---|
+| LithoBench, NeurIPS 2023 | https://papers.nips.cc/paper/2023/hash/604b9fa9e1c16284e6517d923cf9ff20-Abstract-Datasets_and_Benchmarks.html | benchmark, synthetic reference outputs |
+| OpenILT, ASICON 2023 | https://ieeexplore.ieee.org/document/10396314/ | independent forward and inverse baseline |
+| OpenILT code | https://github.com/OpenOPC/OpenILT | candidate adapter |
+| OpenFuILT | https://github.com/OpenOPC/OpenFuILT | full-chip boundary and distribution |
+| LithoGRPO, ICML 2026 | https://proceedings.mlr.press/v306/lai26f.html | generative RL benchmark |
+| ARLO, Scientific Reports 2026 | https://www.nature.com/articles/s41598-026-43555-z | mask RL, shot count trade-off |
+| Physics-guided ILT RL, Optics Express 2025 | https://doi.org/10.1364/OE.572245 | structured actions |
+| Multi-stage etching offline RL, 2026 | https://doi.org/10.1016/j.mssp.2026.110640 | cross-step control; proprietary calibration |
+| STwinner | https://www.sciencedirect.com/science/article/pii/S2666998625003394 | calibrated TCAD plus neural operators |
+| Distributional SAC CMP | https://ieeexplore.ieee.org/document/10878415/ | virtual metrology and run-to-run control |
+| ViennaPS | https://viennatools.github.io/ViennaPS/ | level-set topography and process solvers |
+| ViennaPS paper | https://doi.org/10.1016/j.softx.2025.102453 | numerical foundations |
+| euvsimulator | https://github.com/Flowbudget/euvsimulator | optical/resist candidate; maturity audit needed |
+| OpenLithoHub | https://github.com/OpenLithoHub/OpenLithoHub | workflow candidate; maturity audit needed |
+| OpenTCAD | https://github.com/abhineet-agarwal/opentcad | process/device glue candidate; maturity audit needed |
+| DEVSIM | https://devsim.org/introduction.html | finite-volume PDE device simulation |
+| DEVSIM MOSFET | https://github.com/devsim/devsim_3dmos | published example |
+| Process Emulator | https://github.com/hdkwak/processemulator | voxel-based educational reference |
+| TCAD-Simulator | https://github.com/FonaTech/TCAD-Simulator | process UI and recipe reference |
+| PySCFabSim | https://prosysscience.github.io/PySCFabSim-release/ | factory logistics, not physical fabrication |
+| SKY130 | https://skywater-pdk.readthedocs.io/en/main/ | design rules/electrical reference, not full recipe |
+| ASAP7 | https://asap.asu.edu/ | predictive design kit, not manufacturable |
+| OpenROAD | https://openroad.readthedocs.io/en/latest/main/README.html | RTL-to-layout, not physical fabrication |
+| ASML Rayleigh | https://www.asml.com/en/technology/lithography-principles/rayleigh-criterion | optical scaling |
+| ASML sources | https://www.asml.com/en/technology/lithography-principles/light-and-lasers | EUV vs DUV distinction |
+| UCI SECOM | https://archive.ics.uci.edu/dataset/179/secom | sensor/pass-fail data; not intervention logs |
+| Synopsys Sentaurus | https://www.synopsys.com/manufacturing/tcad/process-simulation.html | commercial reference |
+| Silvaco Victory Process | https://silvaco.com/products/manufacturing/tcad/victory-process/ | commercial process-to-device precedent |
+| Lam SEMulator3D | https://www.lamresearch.com/product/semulator3d/ | commercial integrated virtual fabrication |
+| Stable Baselines3 | https://stable-baselines3.readthedocs.io/en/master/guide/custom_env.html | future RL environment contract |
+
+## MVP 0.1 implementation references
+
+- Farama Foundation, Gymnasium Env API: https://gymnasium.farama.org/main/api/env/ (reset/step semantics; accessed 2026-12-14).
+- Farama Foundation, custom environment guide: https://gymnasium.farama.org/main/tutorials/gymnasium_basics/environment_creation/ (seeding and observation copies; accessed 2026-12-14).
