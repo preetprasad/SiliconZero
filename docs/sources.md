@@ -46,3 +46,10 @@ Public primary papers, project documentation and repositories consulted or ident
 - Shapely predicate definitions: https://shapely.readthedocs.io/en/stable/predicates.html (accessed 2026-12-14).
 - gdstk units and precision: https://heitzmann.github.io/gdstk/gettingstarted.html (accessed 2026-12-14).
 These are implementation references, not evidence of industrial process accuracy or external interoperability.
+
+## MVP 0.3 optical formulations (accessed 2026-12-14)
+- Abbe/Hopkins unified formulation, PIER 185: https://www.jpier.org/issues/volume.html?paper=26031208 — numerical cross-model verification and discretization differences.
+- Recent advances in computational lithography technology: https://link.springer.com/article/10.1007/s44275-025-00032-5 — Abbe source integration, Hopkins TCC and physical limitations.
+- Computational optical lithography systems: https://onlinelibrary.wiley.com/doi/10.1002/9780470618943.ch2 — partially coherent imaging and SVD-based approximations.
+- Open-access partially coherent imaging formulation: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0192937 — source shifts and TCC representation.
+These references inform the mathematics; they do not validate the new implementation against measured scanner data. No external code or calibrated kernels were imported.

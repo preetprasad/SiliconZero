@@ -1,0 +1,3 @@
+Full rank agreement: 4.440892098500626e-16
+Explicit TCC: {'shape': [9, 11], 'abbe': {'max_abs': 1.6653345369377348e-16, 'rmse': 7.750706496483019e-17, 'relative_l2': 4.1205855511220146e-16}, 'socs': {'max_abs': 1.942890293094024e-16, 'rmse': 8.084855909800339e-17, 'relative_l2': 4.2982327430336197e-16}}
+Wrote results/mvp03/optics.json

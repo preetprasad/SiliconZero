@@ -1,56 +1,60 @@
-# SiliconZero — MVP 0.2 (package 0.2.0)
+# SiliconZero — MVP 0.3 (package 0.3.0)
 
-Physics-informed sequential semiconductor fabrication research. Cumulative release from MVP 0.1.0. **Uncalibrated F0 educational simulator**, not a calibrated DUV/EUV scanner or physical manufacturing recipe.
+Physics-informed sequential semiconductor fabrication research. Cumulative release from MVP 0.2.0. Adds an uncalibrated scalar thin-mask partially coherent optical engine; resist and etch remain F0 proxies. Not an industrial DUV/EUV simulator or manufacturing recipe.
 
 ## Quick start
 
 ```sh
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[test]'
-python -m pytest -q -rs
-python -m siliconzero.layout_demo
-```
-
-Optional integration tests (Gymnasium and independent gdstk oracle):
-
-```sh
 python -m pip install -e '.[test,gym,interoperability]'
 python -m pytest -q -rs
+python -m siliconzero.optics_demo
 ```
 
-## Layout API
+If optional dependencies are unavailable, install `.[test]` for core tests. Both optional modules are skipped without their real dependencies; no mocks are used as substitutes.
+
+## Partially coherent imaging
 
 ```python
-from siliconzero.gds import read_gds
-from siliconzero.geometry import LayerKey, LayerSpec, Window, rasterize, layout_scenario
-from siliconzero.contracts import Grid, Disturbance, ExposureAction, EtchAction
-from siliconzero.core import ProcessEngine
+from siliconzero.optics import Illumination, Pupil, ImagingConfig, abbe, compile_socs
+from siliconzero.core import ProcessEngine, synthetic_scenario
+from siliconzero.optics import PartialCoherenceBackend
+from siliconzero.contracts import ExposureAction, EtchAction
 
-layout = read_gds('results/mvp02/hierarchy.gds')
-window = Window(Grid(64, 64, 20), (0, 0))
-mapping = {LayerKey(1,0): LayerSpec('active','silicon'),
-           LayerKey(2,7): LayerSpec('contact','metal','contact')}
-layers = rasterize(layout.flatten('TOP'), window, mapping, mode='area')
-scenario = layout_scenario(layers['active'], window, Disturbance(0,1), family=0)
-engine = ProcessEngine()
+settings = ImagingConfig(
+    illumination=Illumination.annular(inner=0.2, outer=0.8, radial=3, angular=12),
+    pupil=Pupil(astigmatism=0.04, coma=0.03, spherical=0.02),
+    boundary='periodic',
+)
+scenario = synthetic_scenario(42)
+image = abbe(scenario.target, focus_nm=80, settings=settings)
+compiled = compile_socs(scenario.target.shape, focus_nm=80, settings=settings, rank=8)
+approximation = compiled.image(scenario.target)
+print(compiled.retained_fraction)  # TCC trace fraction, not image accuracy
+
+engine = ProcessEngine(backend=PartialCoherenceBackend(settings))
 engine.reset(scenario)
-engine.step(ExposureAction(4))
-result = engine.step(EtchAction(2))
-print(result.reward)
+engine.step(ExposureAction(3))
+print(engine.step(EtchAction(2)).reward)
 ```
 
-GDSII subset: BOUNDARY, SREF, AREF; relative rotation, magnification, reflection and nested arrays. Coordinates are physical nanometres, row zero at lowest Cartesian y. The reader intentionally rejects PATH, TEXT, BOX, NODE, optional metadata/properties, absolute STRANS flags, non-simple boundaries, trailing padding and other unsupported records. No full GDSII conformance is claimed. Mapping is explicit and synthetic, not a PDK. Raster modes: inclusive pixel-center point sampling and geometric pixel-intersection area fraction (threshold defaults to 0.5); overlap union before sampling, clipping to the explicit window. Fractional coverage is not itself an optical mask; only the binary layer is passed to the unchanged F0 backend. The legacy family label is manually supplied. No actual material stacking, process flow or electrical verification.
+- Source coordinates are normalized to NA/lambda; custom positive weights are normalized to sum to one. Center, disk (annular inner=0), annulus, dipole and quadrupole sources are supported.
+- Pupil supports circular or centrally obscured aperture, exponential radial amplitude apodization, paraxial defocus and unnormalized polynomial wave aberrations (coefficients in waves).
+- `abbe` integrates weighted coherent intensities. `compile_socs` factors the Hopkins TCC via the source-space Gram eigensystem; full rank reproduces discrete Abbe. Reuse compiled kernels only for the same grid, optical configuration and focus. `hopkins_direct` is a tiny-grid (<=256 padded pixels) explicit quadratic-form oracle.
+- Periodic boundaries are the default; `boundary='zero', pad_pixels=N` pads with opaque exterior and crops after FFT imaging. This is a finite periodic embedding, not an exact nonperiodic solver. Guard-region convergence must be checked. No per-image intensity normalization.
+- Direct optics API accepts thin complex amplitude masks with magnitude <=1; the existing ProcessEngine still uses binary scenario targets. A source-grid memory cap bounds dense transfer-stack allocation.
 
-## Regression and verification
+## Results and limits
 
-93 tests passed locally; 2 optional test modules skipped because Gymnasium and gdstk could not be installed. Legacy 6,000-episode replay was byte-identical. New layout experiment evaluates three raster resolutions, all 15 recipes and 25 deterministic process corners. See [release report](docs/mvp-0.2-report.md), [raw results](results/mvp02/layout.json), [test log](results/mvp02/tests.txt) and [dependency attempt](results/mvp02/dependency-attempt.txt).
+132 core tests passed (93 inherited + 39 new); two optional modules remain skipped because installation failed. Full legacy 6,000-episode benchmark is byte-identical. The three discrete imaging formulations agree at floating-point precision; all six illumination candidates fail the strict 25-corner manufacturing acceptance test on one synthetic layout. See [release report](docs/mvp-0.3-report.md), [raw results](results/mvp03/optics.json), [test log](results/mvp03/tests.txt), [dependency log](results/mvp03/dependency-attempt.txt).
 
-Legacy commands remain unchanged:
+Legacy commands and GDSII subset remain available:
 
 ```sh
+python -m siliconzero.layout_demo
 python -m siliconzero.demo --seed 42 --output results/mvp01/demo.json
-python -m siliconzero.experiment --episodes 2000 --output results/mvp02/legacy-replay.json
+python -m siliconzero.experiment --episodes 2000 --output results/mvp03/legacy-replay.json
 ```
 
-[Previous release README](docs/mvp-0.1-readme.md) · [Research plan](docs/research-plan.md) · [Source register](docs/sources.md). CI configuration includes the optional dependencies; remote CI has not run. No remote repository or portfolio changes were made.
+[Previous release README and GDSII API](docs/mvp-0.2-readme.md) · [Research plan](docs/research-plan.md) · [Sources](docs/sources.md). No remote CI, repository or website modifications were performed. No calibrated optical/process data or electrical verification is included.

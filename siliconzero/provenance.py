@@ -22,6 +22,9 @@ def manifest(engine):
                   disturbance=asdict(sc.disturbance),target_sha256=hashlib.sha256(sc.target.tobytes()).hexdigest()),
                   units=dict(length='nm',focus='nm',pixel='nm',dose='relative dimensionless',etch_bias='pixels',intensity='relative dimensionless'),
                   model_status='uncalibrated educational F0')
+    if callable(getattr(engine.backend, 'provenance', None)):
+        inputs['backend_config'] = engine.backend.provenance()
+        inputs['model_status'] = 'uncalibrated scalar thin-mask partially coherent optics; F0 resist and etch'
     actions = dict(exposure_index=None if s.exposure is None else s.exposure.index,
                    etch_index=None if s.etch is None else s.etch.index)
     return dict(inputs=inputs, input_sha256=digest_json(inputs), actions=actions,
