@@ -53,3 +53,7 @@ These are implementation references, not evidence of industrial process accuracy
 - Computational optical lithography systems: https://onlinelibrary.wiley.com/doi/10.1002/9780470618943.ch2 — partially coherent imaging and SVD-based approximations.
 - Open-access partially coherent imaging formulation: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0192937 — source shifts and TCC representation.
 These references inform the mathematics; they do not validate the new implementation against measured scanner data. No external code or calibrated kernels were imported.
+
+## MVP 0.4 methodological notes
+
+The discrete adjoint is derived directly from the MVP 0.3 Fourier transfer model and checked by central directional differences, not calibrated against measured data. Adam follows Kingma and Ba, *Adam: A Method for Stochastic Optimization* (2014), https://arxiv.org/abs/1412.6980. GP expected improvement follows the standard Gaussian predictive improvement formulation (Jones, Schonlau and Welch, *Efficient Global Optimization of Expensive Black-Box Functions*, 1998, https://doi.org/10.1023/A:1008306431147). These are methodological references, not a claim of reproduction of either paper's experiments.
