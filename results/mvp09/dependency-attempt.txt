@@ -1,0 +1,19 @@
+=== gymnasium
+ERROR: Could not find a version that satisfies the requirement gymnasium (from versions: none)
+ERROR: No matching distribution found for gymnasium
+exit=1
+=== gdstk
+ERROR: Could not find a version that satisfies the requirement gdstk (from versions: none)
+ERROR: No matching distribution found for gdstk
+exit=1
+=== https://github.com/OpenOPC/OpenILT.git
+fatal: unable to access 'https://github.com/OpenOPC/OpenILT.git/': Could not resolve host: github.com
+exit=128
+=== https://github.com/shelljane/lithobench.git
+fatal: unable to access 'https://github.com/shelljane/lithobench.git/': Could not resolve host: github.com
+exit=128
+=== dataset host (not dataset download)
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0curl: (6) Could not resolve host: drive.google.com
+exit=6

@@ -1,3 +1,24 @@
+# SiliconZero — MVP 0.9 (0.9.0)
+
+Fresh procedural design groups, controlled simulation budgets, scaling and ablation experiments, policy-collapse diagnostics, supervised and nominal exhaustive controllers, and a privileged recipe-space ceiling. Synthetic uncalibrated research only; no external dataset or physical fabrication validation.
+
+## Reproduce MVP 0.9
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[test,learning,gym,interoperability]'
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest -q -rs
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m siliconzero.science_demo
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m siliconzero.science_audit --repeat-training
+```
+
+The default benchmark generates 24 original design groups (48 tiles), 12/4/8 groups in train/validation/test, 40 forward-equivalent mask optimisation units per tile, 120/480 training rollouts, three seeds, and 12 paired test trials per tile and regime. `--groups 6 --low 8 --high 30 --trials 2` runs a smaller smoke configuration. Both commands overwrite MVP09 results, so copy the supplied results first. The new benchmark checkpoints include model and optimiser state but are for inference/replay, not exact continuation of this separate training schedule; inherited MVP08 resume support remains unchanged.
+
+See `docs/mvp-0.9-report.md`, `results/mvp09/summary.json`, `results/mvp09/ablations.json`, and `results/mvp09/policy-audit.json`. The oracle is not a deployable controller. It sees all 15 outcomes for the same seeded scenario and selects a passing recipe if possible. It is an action-space diagnostic, not a physical yield estimate.
+
+## Previous release instructions (preserved)
+
 # SiliconZero — MVP 0.8 (0.8.0)
 
 Risk-sensitive, constrained PPO, explicit spatial history, randomised process domains, complete episode-boundary training checkpoints, and conventional regression control. All prior capabilities are preserved. Synthetic, uncalibrated research only.

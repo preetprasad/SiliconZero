@@ -1,0 +1,29 @@
+{
+  "mild": {
+    "scenarios": 192,
+    "recipe_evaluations": 2880,
+    "max_iou": 0.8868552412645591,
+    "scenarios_reaching_iou_threshold": 0,
+    "scenarios_with_topology_free_recipe": 110,
+    "scenarios_with_passing_recipe": 0,
+    "mean_best_iou": 0.759308315614668
+  },
+  "stress": {
+    "scenarios": 192,
+    "recipe_evaluations": 2880,
+    "max_iou": 0.8484848484848485,
+    "scenarios_reaching_iou_threshold": 0,
+    "scenarios_with_topology_free_recipe": 87,
+    "scenarios_with_passing_recipe": 0,
+    "mean_best_iou": 0.7006535575320768
+  },
+  "ood": {
+    "scenarios": 192,
+    "recipe_evaluations": 2880,
+    "max_iou": 0.8302611367127496,
+    "scenarios_reaching_iou_threshold": 0,
+    "scenarios_with_topology_free_recipe": 60,
+    "scenarios_with_passing_recipe": 0,
+    "mean_best_iou": 0.6657749391416873
+  }
+}

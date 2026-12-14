@@ -1,0 +1,1595 @@
+{
+  "summary": {
+    "initial-fixed": {
+      "mild": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.6832635769660733,
+        "lower_cvar": 0.6424109961899541,
+        "worst_iou": 0.11258278145695365,
+        "mean_defects": 1.6927083333333333,
+        "topology_free": 0.5625
+      },
+      "stress": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.6287520880191725,
+        "lower_cvar": 0.541658674076652,
+        "worst_iou": 0.05057096247960848,
+        "mean_defects": 7.0625,
+        "topology_free": 0.005208333333333333
+      },
+      "ood": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.5924176033245244,
+        "lower_cvar": 0.48232661313043945,
+        "worst_iou": 0.032362459546925564,
+        "mean_defects": 12.302083333333334,
+        "topology_free": 0.0
+      }
+    },
+    "adam-fixed": {
+      "mild": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.7584591225138405,
+        "lower_cvar": 0.7363544112293086,
+        "worst_iou": 0.44776119402985076,
+        "mean_defects": 2.9479166666666665,
+        "topology_free": 0.203125
+      },
+      "stress": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.6942198029079192,
+        "lower_cvar": 0.6320346873946234,
+        "worst_iou": 0.36083916083916084,
+        "mean_defects": 10.510416666666666,
+        "topology_free": 0.0
+      },
+      "ood": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.6494698968032602,
+        "lower_cvar": 0.5654175452472398,
+        "worst_iou": 0.25,
+        "mean_defects": 18.515625,
+        "topology_free": 0.0
+      }
+    },
+    "validation-fixed": {
+      "mild": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.6615221995281793,
+        "lower_cvar": 0.6223351534802986,
+        "worst_iou": 0.34597875569044007,
+        "mean_defects": 1.6354166666666667,
+        "topology_free": 0.4375
+      },
+      "stress": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.6354730430008421,
+        "lower_cvar": 0.5484576575554768,
+        "worst_iou": 0.19519519519519518,
+        "mean_defects": 1.9947916666666667,
+        "topology_free": 0.3177083333333333
+      },
+      "ood": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.61700318635603,
+        "lower_cvar": 0.5045944785700134,
+        "worst_iou": 0.14329268292682926,
+        "mean_defects": 2.5416666666666665,
+        "topology_free": 0.21354166666666666
+      }
+    },
+    "feedback": {
+      "mild": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.7542642211584288,
+        "lower_cvar": 0.7227742936705626,
+        "worst_iou": 0.45272525027808674,
+        "mean_defects": 2.78125,
+        "topology_free": 0.20833333333333334
+      },
+      "stress": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.686902656412227,
+        "lower_cvar": 0.6286142052645642,
+        "worst_iou": 0.42393736017897093,
+        "mean_defects": 7.822916666666667,
+        "topology_free": 0.041666666666666664
+      },
+      "ood": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.6428092689665512,
+        "lower_cvar": 0.5698859959085467,
+        "worst_iou": 0.3890784982935154,
+        "mean_defects": 12.604166666666666,
+        "topology_free": 0.015625
+      }
+    },
+    "archived-risk": {
+      "mild": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6749601144197759,
+        "lower_cvar": 0.6405660080291805,
+        "worst_iou": 0.34597875569044007,
+        "mean_defects": 1.5520833333333333,
+        "topology_free": 0.4270833333333333
+      },
+      "stress": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6472547779197693,
+        "lower_cvar": 0.5739448883219299,
+        "worst_iou": 0.19519519519519518,
+        "mean_defects": 2.060763888888889,
+        "topology_free": 0.2916666666666667
+      },
+      "ood": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6245480799975233,
+        "lower_cvar": 0.5273617823945165,
+        "worst_iou": 0.14329268292682926,
+        "mean_defects": 2.6770833333333335,
+        "topology_free": 0.19444444444444445
+      }
+    },
+    "risk-low": {
+      "mild": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.658469195567991,
+        "lower_cvar": 0.6237824661924499,
+        "worst_iou": 0.34597875569044007,
+        "mean_defects": 1.7725694444444444,
+        "topology_free": 0.3697916666666667
+      },
+      "stress": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6319307528447625,
+        "lower_cvar": 0.5583842673898906,
+        "worst_iou": 0.19519519519519518,
+        "mean_defects": 2.4774305555555554,
+        "topology_free": 0.24305555555555555
+      },
+      "ood": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6108086959967429,
+        "lower_cvar": 0.5175913683067087,
+        "worst_iou": 0.14329268292682926,
+        "mean_defects": 3.2447916666666665,
+        "topology_free": 0.15104166666666666
+      }
+    },
+    "risk-high": {
+      "mild": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6749601144197759,
+        "lower_cvar": 0.6405660080291805,
+        "worst_iou": 0.34597875569044007,
+        "mean_defects": 1.5520833333333333,
+        "topology_free": 0.4270833333333333
+      },
+      "stress": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6472547779197693,
+        "lower_cvar": 0.5739448883219299,
+        "worst_iou": 0.19519519519519518,
+        "mean_defects": 2.060763888888889,
+        "topology_free": 0.2916666666666667
+      },
+      "ood": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6245480799975234,
+        "lower_cvar": 0.5273617823945166,
+        "worst_iou": 0.14329268292682926,
+        "mean_defects": 2.6770833333333335,
+        "topology_free": 0.19444444444444445
+      }
+    },
+    "no-metrology": {
+      "mild": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6749601144197759,
+        "lower_cvar": 0.6405660080291805,
+        "worst_iou": 0.34597875569044007,
+        "mean_defects": 1.5520833333333333,
+        "topology_free": 0.4270833333333333
+      },
+      "stress": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6472547779197693,
+        "lower_cvar": 0.5739448883219299,
+        "worst_iou": 0.19519519519519518,
+        "mean_defects": 2.060763888888889,
+        "topology_free": 0.2916666666666667
+      },
+      "ood": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6245480799975234,
+        "lower_cvar": 0.5273617823945166,
+        "worst_iou": 0.14329268292682926,
+        "mean_defects": 2.6770833333333335,
+        "topology_free": 0.19444444444444445
+      }
+    },
+    "coarse": {
+      "mild": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6554161916078027,
+        "lower_cvar": 0.6252297789046013,
+        "worst_iou": 0.34597875569044007,
+        "mean_defects": 1.9097222222222223,
+        "topology_free": 0.3020833333333333
+      },
+      "stress": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6283884626886831,
+        "lower_cvar": 0.5683108772243041,
+        "worst_iou": 0.19519519519519518,
+        "mean_defects": 2.9600694444444446,
+        "topology_free": 0.1684027777777778
+      },
+      "ood": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6046142056374562,
+        "lower_cvar": 0.5305882580434039,
+        "worst_iou": 0.14329268292682926,
+        "mean_defects": 3.9479166666666665,
+        "topology_free": 0.08854166666666667
+      }
+    },
+    "legacy-reward": {
+      "mild": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6853450253511845,
+        "lower_cvar": 0.660244175290214,
+        "worst_iou": 0.3656804733727811,
+        "mean_defects": 1.6059027777777777,
+        "topology_free": 0.3489583333333333
+      },
+      "stress": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6554942226826171,
+        "lower_cvar": 0.6093587289227966,
+        "worst_iou": 0.37077131258457374,
+        "mean_defects": 2.609375,
+        "topology_free": 0.1909722222222222
+      },
+      "ood": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6258984832797299,
+        "lower_cvar": 0.563125975955715,
+        "worst_iou": 0.28342245989304815,
+        "mean_defects": 3.515625,
+        "topology_free": 0.11284722222222222
+      }
+    },
+    "model": {
+      "mild": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6615221995281791,
+        "lower_cvar": 0.6223351534802984,
+        "worst_iou": 0.34597875569044007,
+        "mean_defects": 1.6354166666666667,
+        "topology_free": 0.4375
+      },
+      "stress": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.635473043000842,
+        "lower_cvar": 0.5484576575554768,
+        "worst_iou": 0.19519519519519518,
+        "mean_defects": 1.9947916666666667,
+        "topology_free": 0.3177083333333333
+      },
+      "ood": {
+        "trials": 576,
+        "accepted": 0,
+        "mean_iou": 0.6170031863560299,
+        "lower_cvar": 0.5045944785700134,
+        "worst_iou": 0.14329268292682926,
+        "mean_defects": 2.5416666666666665,
+        "topology_free": 0.21354166666666666
+      }
+    },
+    "nominal-exhaustive": {
+      "mild": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.7420736941702556,
+        "lower_cvar": 0.7121986333646524,
+        "worst_iou": 0.44776119402985076,
+        "mean_defects": 2.5,
+        "topology_free": 0.3177083333333333
+      },
+      "stress": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.6776003003390237,
+        "lower_cvar": 0.608359602107452,
+        "worst_iou": 0.36083916083916084,
+        "mean_defects": 9.145833333333334,
+        "topology_free": 0.052083333333333336
+      },
+      "ood": {
+        "trials": 192,
+        "accepted": 0,
+        "mean_iou": 0.6344769002657854,
+        "lower_cvar": 0.5410676216306982,
+        "worst_iou": 0.25,
+        "mean_defects": 15.958333333333334,
+        "topology_free": 0.03125
+      }
+    }
+  },
+  "oracle_summary": {
+    "mild": {
+      "trials": 192,
+      "accepted": 0,
+      "mean_iou": 0.7407091006463125,
+      "lower_cvar": 0.6810386122512646,
+      "worst_iou": 0.45755237045203967,
+      "mean_defects": 2.0,
+      "topology_free": 0.5729166666666666,
+      "any_recipe_pass": 0,
+      "mean_max_iou": 0.759308315614668
+    },
+    "stress": {
+      "trials": 192,
+      "accepted": 0,
+      "mean_iou": 0.684445606920054,
+      "lower_cvar": 0.5849848804320497,
+      "worst_iou": 0.018461538461538463,
+      "mean_defects": 5.276041666666667,
+      "topology_free": 0.453125,
+      "any_recipe_pass": 0,
+      "mean_max_iou": 0.7006535575320768
+    },
+    "ood": {
+      "trials": 192,
+      "accepted": 0,
+      "mean_iou": 0.6615399703716404,
+      "lower_cvar": 0.5935370241196556,
+      "worst_iou": 0.3890784982935154,
+      "mean_defects": 7.302083333333333,
+      "topology_free": 0.3125,
+      "any_recipe_pass": 0,
+      "mean_max_iou": 0.6657749391416873
+    }
+  },
+  "paired_design_bootstrap": {
+    "risk-low": {
+      "mild": {
+        "mean": -0.09998992694584952,
+        "interval": [
+          -0.1336686959806348,
+          -0.07202721730316397
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "stress": {
+        "mean": -0.06228905006315675,
+        "interval": [
+          -0.07691295579000977,
+          -0.049699665719714674
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "ood": {
+        "mean": -0.038661200806517165,
+        "interval": [
+          -0.0475828949879629,
+          -0.030455195946837356
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "risk-high": {
+      "mild": {
+        "mean": -0.08349900809406452,
+        "interval": [
+          -0.11802770570058078,
+          -0.051782434657556616
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "stress": {
+        "mean": -0.04696502498815005,
+        "interval": [
+          -0.06481967813270895,
+          -0.030725581276788993
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "ood": {
+        "mean": -0.024921816805736862,
+        "interval": [
+          -0.035460798542215975,
+          -0.015572828580167933
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "no-metrology": {
+      "mild": {
+        "mean": -0.08349900809406452,
+        "interval": [
+          -0.11802770570058078,
+          -0.051782434657556616
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "stress": {
+        "mean": -0.04696502498815005,
+        "interval": [
+          -0.06481967813270895,
+          -0.030725581276788993
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "ood": {
+        "mean": -0.024921816805736862,
+        "interval": [
+          -0.035460798542215975,
+          -0.015572828580167933
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "coarse": {
+      "mild": {
+        "mean": -0.10304293090603778,
+        "interval": [
+          -0.1249251817911997,
+          -0.08157524866937457
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "stress": {
+        "mean": -0.0658313402192362,
+        "interval": [
+          -0.07842761250162102,
+          -0.05259760687956084
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "ood": {
+        "mean": -0.04485569116580407,
+        "interval": [
+          -0.05745350778115425,
+          -0.03256762550213286
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "legacy-reward": {
+      "mild": {
+        "mean": -0.07311409716265603,
+        "interval": [
+          -0.08152737585131604,
+          -0.06304674559240532
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "stress": {
+        "mean": -0.038725580225302224,
+        "interval": [
+          -0.049573046173645205,
+          -0.02903084031561099
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "ood": {
+        "mean": -0.02357141352353037,
+        "interval": [
+          -0.036160459891373245,
+          -0.012615435975592483
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "model": {
+      "mild": {
+        "mean": -0.09693692298566126,
+        "interval": [
+          -0.1465383047451464,
+          -0.052250511747945295
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "stress": {
+        "mean": -0.05874675990707732,
+        "interval": [
+          -0.0849317731989391,
+          -0.03448186881426266
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "ood": {
+        "mean": -0.03246671044723026,
+        "interval": [
+          -0.04985609813779192,
+          -0.017158338044362897
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "nominal-exhaustive": {
+      "mild": {
+        "mean": -0.016385428343584918,
+        "interval": [
+          -0.036339605660231714,
+          -0.0024617722308080815
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "stress": {
+        "mean": -0.01661950256889552,
+        "interval": [
+          -0.03394865063443077,
+          -0.0030803606187790903
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "ood": {
+        "mean": -0.014992996537474787,
+        "interval": [
+          -0.030006795357548396,
+          -0.0022249290726189326
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    }
+  },
+  "policy_audits": [
+    {
+      "method": "initial-fixed",
+      "seed": null,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          576,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "adam-fixed",
+      "seed": null,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          576,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "validation-fixed",
+      "seed": null,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "feedback",
+      "seed": null,
+      "unique_recipes": 3,
+      "dominant_fraction": 0.7534722222222222,
+      "entropy_bits": 1.0499934924711494,
+      "fixed": false,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          79,
+          434,
+          63
+        ]
+      ]
+    },
+    {
+      "method": "archived-risk",
+      "seed": 81,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "archived-risk",
+      "seed": 82,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "archived-risk",
+      "seed": 83,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "risk-low",
+      "seed": 91,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "risk-low",
+      "seed": 92,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "risk-low",
+      "seed": 93,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ]
+      ]
+    },
+    {
+      "method": "risk-high",
+      "seed": 91,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "risk-high",
+      "seed": 92,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "risk-high",
+      "seed": 93,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "no-metrology",
+      "seed": 91,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "no-metrology",
+      "seed": 92,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "no-metrology",
+      "seed": 93,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "coarse",
+      "seed": 91,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "coarse",
+      "seed": 92,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ]
+      ]
+    },
+    {
+      "method": "coarse",
+      "seed": 93,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ]
+      ]
+    },
+    {
+      "method": "legacy-reward",
+      "seed": 91,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "legacy-reward",
+      "seed": 92,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "legacy-reward",
+      "seed": 93,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ]
+      ]
+    },
+    {
+      "method": "model",
+      "seed": 91,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "model",
+      "seed": 92,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "model",
+      "seed": 93,
+      "unique_recipes": 1,
+      "dominant_fraction": 1.0,
+      "entropy_bits": -0.0,
+      "fixed": true,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          576
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "method": "nominal-exhaustive",
+      "seed": null,
+      "unique_recipes": 3,
+      "dominant_fraction": 0.6875,
+      "entropy_bits": 1.1994602933016414,
+      "fixed": false,
+      "recipe_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          72
+        ],
+        [
+          0,
+          108,
+          0
+        ],
+        [
+          0,
+          396,
+          0
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "groups": 24,
+    "low": 120,
+    "high": 480,
+    "trials": 12,
+    "seeds": [
+      91,
+      92,
+      93
+    ],
+    "regimes": {
+      "mild": {
+        "noise": {
+          "focus_sd_nm": 40.0,
+          "dose_log_sd": 0.035,
+          "overlay_sd_nm": 4.0,
+          "spatial_dose_log_sd": 0.025,
+          "dose_corr_nm": 80.0,
+          "threshold_log_sd": 0.025,
+          "threshold_corr_nm": 40.0,
+          "photons_per_unit": 400.0,
+          "metrology_ratio_sd": 0.025,
+          "overlay_boundary": "zero"
+        },
+        "sensor": {
+          "blur_px": 1.5,
+          "read_sd": 0.025
+        }
+      },
+      "stress": {
+        "noise": {
+          "focus_sd_nm": 85.0,
+          "dose_log_sd": 0.08,
+          "overlay_sd_nm": 10.0,
+          "spatial_dose_log_sd": 0.06,
+          "dose_corr_nm": 80.0,
+          "threshold_log_sd": 0.07,
+          "threshold_corr_nm": 40.0,
+          "photons_per_unit": 100.0,
+          "metrology_ratio_sd": 0.06,
+          "overlay_boundary": "zero"
+        },
+        "sensor": {
+          "blur_px": 1.8,
+          "read_sd": 0.05
+        }
+      },
+      "ood": {
+        "noise": {
+          "focus_sd_nm": 110.0,
+          "dose_log_sd": 0.1,
+          "overlay_sd_nm": 13.0,
+          "spatial_dose_log_sd": 0.08,
+          "dose_corr_nm": 80.0,
+          "threshold_log_sd": 0.09,
+          "threshold_corr_nm": 40.0,
+          "photons_per_unit": 60.0,
+          "metrology_ratio_sd": 0.08,
+          "overlay_boundary": "zero"
+        },
+        "sensor": {
+          "blur_px": 2.3,
+          "read_sd": 0.08
+        }
+      }
+    },
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5"
+  }
+}

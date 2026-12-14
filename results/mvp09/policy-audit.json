@@ -1,0 +1,3044 @@
+[
+  {
+    "method": "initial-fixed",
+    "seed": null,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        192,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "initial-fixed",
+    "seed": null,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        192,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "initial-fixed",
+    "seed": null,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        192,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "adam-fixed",
+    "seed": null,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        192,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "adam-fixed",
+    "seed": null,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        192,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "adam-fixed",
+    "seed": null,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        192,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "validation-fixed",
+    "seed": null,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "validation-fixed",
+    "seed": null,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "validation-fixed",
+    "seed": null,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "feedback",
+    "seed": null,
+    "regime": "mild",
+    "unique_recipes": 3,
+    "dominant_fraction": 0.90625,
+    "entropy_bits": 0.5417778693328626,
+    "fixed": false,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        174,
+        8
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 3,
+    "within_tile_fixed_fraction": 0.5625
+  },
+  {
+    "method": "feedback",
+    "seed": null,
+    "regime": "stress",
+    "unique_recipes": 3,
+    "dominant_fraction": 0.7239583333333334,
+    "entropy_bits": 1.1202729676972956,
+    "fixed": false,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        31,
+        139,
+        22
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 3,
+    "within_tile_fixed_fraction": 0.0625
+  },
+  {
+    "method": "feedback",
+    "seed": null,
+    "regime": "ood",
+    "unique_recipes": 3,
+    "dominant_fraction": 0.6302083333333334,
+    "entropy_bits": 1.3189796717632856,
+    "fixed": false,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        38,
+        121,
+        33
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 3,
+    "within_tile_fixed_fraction": 0.0
+  },
+  {
+    "method": "archived-risk",
+    "seed": 81,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "archived-risk",
+    "seed": 81,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "archived-risk",
+    "seed": 81,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "archived-risk",
+    "seed": 82,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "archived-risk",
+    "seed": 82,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "archived-risk",
+    "seed": 82,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "archived-risk",
+    "seed": 83,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "archived-risk",
+    "seed": 83,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "archived-risk",
+    "seed": 83,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-low",
+    "seed": 91,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-low",
+    "seed": 91,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-low",
+    "seed": 91,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-low",
+    "seed": 92,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-low",
+    "seed": 92,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-low",
+    "seed": 92,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-low",
+    "seed": 93,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-low",
+    "seed": 93,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-low",
+    "seed": 93,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-high",
+    "seed": 91,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-high",
+    "seed": 91,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-high",
+    "seed": 91,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-high",
+    "seed": 92,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-high",
+    "seed": 92,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-high",
+    "seed": 92,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-high",
+    "seed": 93,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-high",
+    "seed": 93,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "risk-high",
+    "seed": 93,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "no-metrology",
+    "seed": 91,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "no-metrology",
+    "seed": 91,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "no-metrology",
+    "seed": 91,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "no-metrology",
+    "seed": 92,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "no-metrology",
+    "seed": 92,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "no-metrology",
+    "seed": 92,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "no-metrology",
+    "seed": 93,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "no-metrology",
+    "seed": 93,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "no-metrology",
+    "seed": 93,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "coarse",
+    "seed": 91,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "coarse",
+    "seed": 91,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "coarse",
+    "seed": 91,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "coarse",
+    "seed": 92,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "coarse",
+    "seed": 92,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "coarse",
+    "seed": 92,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "coarse",
+    "seed": 93,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "coarse",
+    "seed": 93,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "coarse",
+    "seed": 93,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "legacy-reward",
+    "seed": 91,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "legacy-reward",
+    "seed": 91,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "legacy-reward",
+    "seed": 91,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "legacy-reward",
+    "seed": 92,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "legacy-reward",
+    "seed": 92,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "legacy-reward",
+    "seed": 92,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "legacy-reward",
+    "seed": 93,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "legacy-reward",
+    "seed": 93,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "legacy-reward",
+    "seed": 93,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "model",
+    "seed": 91,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "model",
+    "seed": 91,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "model",
+    "seed": 91,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "model",
+    "seed": 92,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "model",
+    "seed": 92,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "model",
+    "seed": 92,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "model",
+    "seed": 93,
+    "regime": "mild",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "model",
+    "seed": 93,
+    "regime": "stress",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "model",
+    "seed": 93,
+    "regime": "ood",
+    "unique_recipes": 1,
+    "dominant_fraction": 1.0,
+    "entropy_bits": -0.0,
+    "fixed": true,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        192
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "unique_exposure": 1,
+    "unique_etch": 1,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "nominal-exhaustive",
+    "seed": null,
+    "regime": "mild",
+    "unique_recipes": 3,
+    "dominant_fraction": 0.6875,
+    "entropy_bits": 1.1994602933016414,
+    "fixed": false,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        24
+      ],
+      [
+        0,
+        36,
+        0
+      ],
+      [
+        0,
+        132,
+        0
+      ]
+    ],
+    "unique_exposure": 3,
+    "unique_etch": 2,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "nominal-exhaustive",
+    "seed": null,
+    "regime": "stress",
+    "unique_recipes": 3,
+    "dominant_fraction": 0.6875,
+    "entropy_bits": 1.1994602933016414,
+    "fixed": false,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        24
+      ],
+      [
+        0,
+        36,
+        0
+      ],
+      [
+        0,
+        132,
+        0
+      ]
+    ],
+    "unique_exposure": 3,
+    "unique_etch": 2,
+    "within_tile_fixed_fraction": 1.0
+  },
+  {
+    "method": "nominal-exhaustive",
+    "seed": null,
+    "regime": "ood",
+    "unique_recipes": 3,
+    "dominant_fraction": 0.6875,
+    "entropy_bits": 1.1994602933016414,
+    "fixed": false,
+    "recipe_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        24
+      ],
+      [
+        0,
+        36,
+        0
+      ],
+      [
+        0,
+        132,
+        0
+      ]
+    ],
+    "unique_exposure": 3,
+    "unique_etch": 2,
+    "within_tile_fixed_fraction": 1.0
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "inherited_files": 220,
+  "byte_identical": 216,
+  "changed": [
+    "README.md",
+    "pyproject.toml",
+    "siliconzero/__init__.py",
+    ".github/workflows/tests.yml"
+  ],
+  "removed": [],
+  "legacy_byte_identical": true,
+  "legacy_sha256": "e65772e81f83f3d36cf47aa2c91629408a8bcfdc2a75be547e837fb959d320b1"
+}
