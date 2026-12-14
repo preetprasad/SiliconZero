@@ -1,0 +1,15 @@
+=== gymnasium ===
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+ERROR: Could not find a version that satisfies the requirement gymnasium (from versions: none)
+ERROR: No matching distribution found for gymnasium
+=== gdstk ===
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+ERROR: Could not find a version that satisfies the requirement gdstk (from versions: none)
+ERROR: No matching distribution found for gdstk
+=== https://github.com/OpenOPC/OpenILT.git ===
+fatal: unable to access 'https://github.com/OpenOPC/OpenILT.git/': Could not resolve host: github.com
+=== https://github.com/shelljane/lithobench.git ===
+fatal: unable to access 'https://github.com/shelljane/lithobench.git/': Could not resolve host: github.com
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: drive.google.com

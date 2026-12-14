@@ -66,3 +66,9 @@ The discrete adjoint is derived directly from the MVP 0.3 Fourier transfer model
 - https://raw.githubusercontent.com/OpenOPC/OpenILT/main/pyilt/evaluation.py — binary L2 sum, two-image PVB, native EPE sparse probes. Our raster edge-midpoint distance metric is NOT that EPE count.
 - https://raw.githubusercontent.com/OpenOPC/OpenILT/main/pylitho/exact.py and https://raw.githubusercontent.com/OpenOPC/OpenILT/main/config/lithosimple.txt — external forward API and nominal/maximum/minimum corner order.
 These public sources informed original adapter code; no downloaded LithoBench data, external code or kernel assets were executed in this environment.
+
+## MVP 0.6 sources (accessed 2026-12-14)
+
+- imec, [Imec pushes the limits of EUV lithography single exposure for future logic and memory applications](https://www.imec-int.com/en/imec-magazine/imec-magazine-march-2018/imec-pushes-the-limits-of-euv-lithography-single-exposure-for-future-logic-and-memory-applications), March 2018. Background on stochastic failures and roughness; does not calibrate our proxy.
+- [Unraveling the relative impact of material and optical stochastic effects on EUV LWR](https://www.nature.com/articles/s41598-025-29021-2), Scientific Reports (2025). Distinguishes material and optical effects; motivates separate threshold and shot-noise streams. No parameter fit or reproduction claimed.
+- NIST/SEMATECH e-Handbook, [Confidence intervals for proportions](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm). Wilson score interval formula and motivation. No experimental validation of the simulator implied.

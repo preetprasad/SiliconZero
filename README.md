@@ -1,4 +1,47 @@
-# SiliconZero — MVP 0.5 (0.5.0)
+# SiliconZero — MVP 0.6 (0.6.0)
+
+Cumulative semiconductor simulation research platform. This release adds a seeded stochastic optical/exposure backend, noisy metrology, raster straight-edge roughness, paired Monte Carlo trials and uncertainty/tail-risk evaluation. All models are uncalibrated proxies; no actual wafer yield, LithoBench samples or OpenILT execution results are claimed.
+
+## MVP 0.6 quick start
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[test]'
+python -m pytest -q -rs
+OPENBLAS_NUM_THREADS=1 python -m siliconzero.stochastic_demo
+```
+
+Use `.[test,gym,interoperability]` if optional dependencies are available. To run actual OpenILT, see below. The stochastic demo verifies the inherited synthetic manifest and archived mask hashes before simulating four fixed test tiles; it does not train or tune a policy. Results are in `results/mvp06/stochastic.json` (all trials) and `stochastic.npz` (example printed rasters). For a quick smoke run use `--trials 8`; this overwrites the output, so retain the original results or copy the results directory first.
+
+```python
+from siliconzero.core import synthetic_scenario
+from siliconzero.contracts import ProcessConfig, ExposureAction, EtchAction
+from siliconzero.optics import ImagingConfig, Illumination
+from siliconzero.stochastic import NoiseConfig, make_engine
+from siliconzero.risk import summarize
+import numpy as np
+
+target = synthetic_scenario(42).target
+noise = NoiseConfig(focus_sd_nm=40, dose_log_sd=.035,
+                    overlay_sd_nm=4, spatial_dose_log_sd=.025,
+                    threshold_log_sd=.025, photons_per_unit=400,
+                    metrology_ratio_sd=.025)
+settings = ImagingConfig(Illumination.poles(.7,4,45))
+engine = make_engine(target, target, ProcessConfig(), settings, noise, seed=42)
+obs = engine.step(ExposureAction(4)).observation
+result = engine.step(EtchAction(1))
+print(obs.encode(), result.reward)
+```
+
+Create one engine per trial. The scenario must match its frozen realization. Only the encoded observation should be given to the policy; `state`, `backend.realization`, `measured_area_ratio()` and the raw benchmark are privileged research interfaces. The inherited deterministic `process_window` helper is not compatible with this fixed-realization backend; use the stochastic demo or explicit `make_engine` calls. Existing deterministic APIs and benchmark code are unchanged.
+
+See [MVP 0.6 report](docs/mvp-0.6-report.md) for formulas, results and limitations.
+
+---
+
+## Inherited MVP 0.5 documentation
+
 
 Cumulative computational lithography research platform. This release adds a strict LithoBench-format loader, integrity manifests, original-design grouped splits, raster lithography metrics, an opt-in OpenILT adapter, and a forward-equivalent-budget comparison. **No actual LithoBench samples or OpenILT execution results are included.** The supplied data are explicitly generated synthetic fixtures, not industry data.
 
