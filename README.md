@@ -1,6 +1,6 @@
-# SiliconZero — MVP 0.4 (package 0.4.0)
+# SiliconZero — MVP 0.5 (0.5.0)
 
-Cumulative research release from 0.3.0. Adds differentiable inverse lithography, exact discrete adjoint gradients, projected GD and Adam, Gaussian-process expected-improvement search, tile-grid mask constraints, and binary refinement. Uncalibrated scalar thin-mask optics and educational resist/etch proxies; not an industrial manufacturing recipe.
+Cumulative computational lithography research platform. This release adds a strict LithoBench-format loader, integrity manifests, original-design grouped splits, raster lithography metrics, an opt-in OpenILT adapter, and a forward-equivalent-budget comparison. **No actual LithoBench samples or OpenILT execution results are included.** The supplied data are explicitly generated synthetic fixtures, not industry data.
 
 ## Quick start
 
@@ -9,43 +9,41 @@ python -m venv .venv
 source .venv/bin/activate
 python -m pip install -e '.[test,gym,interoperability]'
 python -m pytest -q -rs
-OPENBLAS_NUM_THREADS=1 python -m siliconzero.inverse_demo
+OPENBLAS_NUM_THREADS=1 python -m siliconzero.benchmark_demo
 ```
 
-Install `.[test]` alone if optional packages are unavailable. Gymnasium and gdstk integration tests were skipped locally; CI requires the real dependencies.
+If optional integrations cannot be installed, use `.[test]`; the core tests run without Gymnasium or gdstk. For actual OpenILT, install its dependencies in the same Python environment, use a trusted checkout with kernel assets, and set `SILICONZERO_OPENILT_ROOT=/absolute/path/to/OpenILT` when running pytest. Never execute an untrusted checkout or load untrusted PyTorch kernel assets.
 
-## Inverse lithography API
+## Actual LithoBench data (not included)
 
-```python
-from siliconzero.core import synthetic_scenario, ProcessEngine
-from siliconzero.contracts import Disturbance, ExposureAction, EtchAction
-from siliconzero.optics import ImagingConfig, Illumination
-from siliconzero.inverse import MaskGrid, Objective, InverseProblem, optimise, CorrectedMaskBackend
+Obtain the archive from the [upstream instructions](https://github.com/shelljane/lithobench#download-the-dataset). Extract it into a trusted local directory after reviewing the archive. The root must be the subset directory, containing `glp/`, `target/`, and `pixelILT/` for mask optimisation. Simulation tasks use `pixelILT/`, `litho/`, and `printed/` (or `resist/` for soft simulation). Files are paired by stem; no automatic resizing or silent intersection. GLP is retained as opaque bytes, not parsed. Supply the actual physical pixel pitch in nanometres; do not guess it from dimensions. `design-map.json` must map each stem to its verified original design ID, not a unique tile ID or guessed filename prefix. If provenance is unavailable, omit the map and use ingestion only; grouped splitting will fail closed.
 
-scenario = synthetic_scenario(42)
-grid = MaskGrid(scenario.target.shape, tile=2)
-settings = ImagingConfig(Illumination.poles(.7, 4, 45))
-problem = InverseProblem(scenario.target, grid, settings,
-    corners=tuple(Disturbance(f,d) for f in (-120,0,120) for d in (.85,1.,1.15)),
-    dose=1.6, objective=Objective(risk=15))
-params, trace = optimise(problem, grid.initial(scenario.target).clip(.05,.95), method='adam', steps=100, learning_rate=.06)
-mask = grid.binary(params)
-print(problem.evaluate(params))
-engine = ProcessEngine(backend=CorrectedMaskBackend(mask, settings))
-engine.reset(scenario)
-engine.step(ExposureAction(4))  # 1.6 relative dose
-result = engine.step(EtchAction(1))  # zero etch bias
-print(result.reward)
+```sh
+python -m siliconzero.dataset_cli manifest --root /path/to/MetalSet \
+  --subset MetalSet --pixel-nm 1 --design-map /path/to/design-map.json \
+  --manifest manifest.json
+python -m siliconzero.dataset_cli verify --root /path/to/MetalSet --manifest manifest.json
+python -m siliconzero.dataset_cli split --root /path/to/MetalSet --manifest manifest.json --output split.json
 ```
 
-`rank` optionally selects a SOCS approximation; gradients match the selected truncated forward model, not the full Abbe model. `BinaryRules` and `polish_binary` add hard raster-proxy limits to the binary refinement stage. Optical settings and dose are fixed during mask optimisation. GP-EI is a low-dimensional signed-distance family baseline, not full pixel-space Bayesian optimisation. See `docs/mvp-0.4-report.md` for mathematics, constraints, experiments, and limitations. Prior API documentation is preserved in `docs/mvp-0.3-readme.md` and earlier archived READMEs.
+The `1` nm above is illustrative, only use if verified for your source. Optional `--checksums` accepts a trusted JSON mapping of relative path to SHA-256 for the exact selected task files. Without this, a manifest establishes a local snapshot, not upstream authenticity. To evaluate a reference mask with upstream optics (no resize):
 
-## Results
+```sh
+python -m siliconzero.dataset_cli openilt --root /path/to/MetalSet \
+  --manifest manifest.json --sample SAMPLE_STEM --openilt-root /path/to/OpenILT \
+  --upstream-epe --output external.json
+```
 
-- `results/mvp04/inverse.json`: complete per-corner results, objective histories, directional finite differences and reproducibility metadata.
-- `results/mvp04/inverse.npz`: target, binary masks, continuous parameters and nominal intensities (load with `allow_pickle=False`).
-- `results/mvp04/patterns.png`: actual simulated arrays, not concept art.
-- `results/mvp04/tests.txt`, `dependency-attempt.txt`, `regression.json`, `legacy-replay.json`: test and preservation evidence.
-- Prior release commands remain available: `python -m siliconzero.optics_demo`, `python -m siliconzero.layout_demo`, and `python -m siliconzero.experiment --episodes 2000 --output results/mvp04/legacy-replay.json`.
+Omit `--upstream-epe` if upstream EPE dependencies are unavailable; the adapter still returns local raster metrics for the actual external output. Upstream EPE uses native pixel coordinates; use the matching native pitch/protocol. The adapter records configuration, source and kernel hashes; it fails on missing/incompatible external code rather than substituting SiliconZero. **Actual execution is pending.**
 
-180 tests passed locally; two optional test modules skipped. Full inherited 6,000-episode benchmark reproduced byte-identically. No new RL training was performed.
+## Equal-budget evaluation
+
+```sh
+python -m siliconzero.benchmark_demo --root /path/to/subset --manifest manifest.json --output results/custom/benchmark.json
+```
+
+The default deterministic design split uses seed 42. The local scalar inverse solver has the inherited source-grid memory limit and requires even-sized arrays for the two-pixel tiles. Large native images may exceed that limit; no implicit crop or rescale is performed. Use a documented, physically consistent, separately manifested subset or crop if needed. This is not a calibrated LithoBench optical model and does not claim canonical scores.
+
+The built-in demo uses 20 generated tiles grouped into 10 designs, 4 test tiles, 24 optimisation runs and 4 no-optimisation baseline runs. Each optimisation uses 40 forward-equivalent units. Local EPE is a symmetric nearest raster-edge-midpoint estimate, not the native OpenILT sparse normal-probe violation count. PVB supports both named two-corner disagreement and the all-corner variation envelope.
+
+See `docs/mvp-0.5-report.md`, `results/mvp05/benchmark.json`, `benchmark.npz`, `manifest.json`, `split.json`, `tests.txt` and `dependency-attempt.txt`. Earlier API documentation and experiments remain in archived READMEs and release directories. All previous commands remain available.

@@ -1,0 +1,50 @@
+{
+  "train": {
+    "designs": [
+      "synthetic-design-08",
+      "synthetic-design-09",
+      "synthetic-design-07",
+      "synthetic-design-04",
+      "synthetic-design-06",
+      "synthetic-design-01"
+    ],
+    "samples": [
+      "synthetic_d01_t0",
+      "synthetic_d01_t1",
+      "synthetic_d04_t0",
+      "synthetic_d04_t1",
+      "synthetic_d06_t0",
+      "synthetic_d06_t1",
+      "synthetic_d07_t0",
+      "synthetic_d07_t1",
+      "synthetic_d08_t0",
+      "synthetic_d08_t1",
+      "synthetic_d09_t0",
+      "synthetic_d09_t1"
+    ]
+  },
+  "validation": {
+    "designs": [
+      "synthetic-design-00",
+      "synthetic-design-02"
+    ],
+    "samples": [
+      "synthetic_d00_t0",
+      "synthetic_d00_t1",
+      "synthetic_d02_t0",
+      "synthetic_d02_t1"
+    ]
+  },
+  "test": {
+    "designs": [
+      "synthetic-design-05",
+      "synthetic-design-03"
+    ],
+    "samples": [
+      "synthetic_d03_t0",
+      "synthetic_d03_t1",
+      "synthetic_d05_t0",
+      "synthetic_d05_t1"
+    ]
+  }
+}

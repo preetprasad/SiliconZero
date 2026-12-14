@@ -57,3 +57,12 @@ These references inform the mathematics; they do not validate the new implementa
 ## MVP 0.4 methodological notes
 
 The discrete adjoint is derived directly from the MVP 0.3 Fourier transfer model and checked by central directional differences, not calibrated against measured data. Adam follows Kingma and Ba, *Adam: A Method for Stochastic Optimization* (2014), https://arxiv.org/abs/1412.6980. GP expected improvement follows the standard Gaussian predictive improvement formulation (Jones, Schonlau and Welch, *Efficient Global Optimization of Expensive Black-Box Functions*, 1998, https://doi.org/10.1023/A:1008306431147). These are methodological references, not a claim of reproduction of either paper's experiments.
+
+## MVP 0.5 external conventions (accessed 2026-12-14)
+- LithoBench, NeurIPS 2023: https://proceedings.neurips.cc/paper_files/paper/2023/hash/604b9fa9e1c16284e6517d923cf9ff20-Abstract-Datasets_and_Benchmarks.html — dataset and benchmark scope.
+- Upstream instructions: https://github.com/shelljane/lithobench — subset names, official data archive and workflow.
+- Native data loader: https://raw.githubusercontent.com/shelljane/lithobench/main/lithobench/dataset.py — PNG/GLP stem pairing and role conventions. SiliconZero intentionally rejects missing pairs rather than silently intersecting them and preserves native size.
+- OpenILT: https://github.com/OpenOPC/OpenILT — reference implementation.
+- https://raw.githubusercontent.com/OpenOPC/OpenILT/main/pyilt/evaluation.py — binary L2 sum, two-image PVB, native EPE sparse probes. Our raster edge-midpoint distance metric is NOT that EPE count.
+- https://raw.githubusercontent.com/OpenOPC/OpenILT/main/pylitho/exact.py and https://raw.githubusercontent.com/OpenOPC/OpenILT/main/config/lithosimple.txt — external forward API and nominal/maximum/minimum corner order.
+These public sources informed original adapter code; no downloaded LithoBench data, external code or kernel assets were executed in this environment.

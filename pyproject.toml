@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "siliconzero-research"
-version = "0.4.0"
+version = "0.5.0"
 requires-python = ">=3.10"
-dependencies = ["numpy>=1.26", "scipy>=1.11", "shapely>=2.0,<3"]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "shapely>=2.0,<3", "Pillow>=10"]
 [project.optional-dependencies]
 test = ["pytest>=8"]
 gym = ["gymnasium>=1.0,<2"]

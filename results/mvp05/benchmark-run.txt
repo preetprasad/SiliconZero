@@ -1,0 +1,4 @@
+synthetic_d03_t0 done
+synthetic_d03_t1 done
+synthetic_d05_t0 done
+synthetic_d05_t1 done
