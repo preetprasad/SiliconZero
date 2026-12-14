@@ -1,0 +1,290 @@
+{
+  "initial-fixed": {
+    "mild": {
+      "mean_iou": 0.7382687415795206,
+      "lower_cvar_iou": 0.7211404984115007,
+      "mean_defects": 0.5208333333333334,
+      "topology_free": 0.5104166666666666,
+      "mean_reward": 0.7226437415795205,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.7014428412874584
+    },
+    "stress": {
+      "mean_iou": 0.7168508252780141,
+      "lower_cvar_iou": 0.6816418990882968,
+      "mean_defects": 3.3229166666666665,
+      "topology_free": 0.041666666666666664,
+      "mean_reward": 0.6274758252780142,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.6446961894953656
+    },
+    "ood": {
+      "mean_iou": 0.6971184902316637,
+      "lower_cvar_iou": 0.6524362947099062,
+      "mean_defects": 7.333333333333333,
+      "topology_free": 0.010416666666666666,
+      "mean_reward": 0.5605559902316637,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.6035751840168244
+    }
+  },
+  "adam-fixed": {
+    "mild": {
+      "mean_iou": 0.8650988072701437,
+      "lower_cvar_iou": 0.8410784789215706,
+      "mean_defects": 1.4375000000000002,
+      "topology_free": 0.34375,
+      "mean_reward": 0.8233279739368105,
+      "accepted": 1,
+      "trials": 96,
+      "worst_iou": 0.7994269340974212
+    },
+    "stress": {
+      "mean_iou": 0.7927320054538344,
+      "lower_cvar_iou": 0.7396818108938807,
+      "mean_defects": 6.927083333333333,
+      "topology_free": 0.010416666666666666,
+      "mean_reward": 0.6567945054538344,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.6731843575418994
+    },
+    "ood": {
+      "mean_iou": 0.7459441626372634,
+      "lower_cvar_iou": 0.674055871644824,
+      "mean_defects": 13.562500000000002,
+      "topology_free": 0.0,
+      "mean_reward": 0.5965691626372633,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.5873452544704264
+    }
+  },
+  "validation-fixed": {
+    "mild": {
+      "mean_iou": 0.8152266930979759,
+      "lower_cvar_iou": 0.7954959186323467,
+      "mean_defects": 0.14583333333333334,
+      "topology_free": 0.8541666666666667,
+      "mean_reward": 0.8108516930979759,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.7589616810877626
+    },
+    "stress": {
+      "mean_iou": 0.7713259446085196,
+      "lower_cvar_iou": 0.7262609544763934,
+      "mean_defects": 0.9895833333333334,
+      "topology_free": 0.41666666666666663,
+      "mean_reward": 0.7416384446085196,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.6693017127799736
+    },
+    "ood": {
+      "mean_iou": 0.7373117779729894,
+      "lower_cvar_iou": 0.6854117131612135,
+      "mean_defects": 1.9791666666666667,
+      "topology_free": 0.15625,
+      "mean_reward": 0.6801242779729894,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.6282383419689119
+    }
+  },
+  "feedback": {
+    "mild": {
+      "mean_iou": 0.8650988072701437,
+      "lower_cvar_iou": 0.8410784789215706,
+      "mean_defects": 1.4375000000000002,
+      "topology_free": 0.34375,
+      "mean_reward": 0.8233279739368105,
+      "accepted": 1,
+      "trials": 96,
+      "worst_iou": 0.7994269340974212
+    },
+    "stress": {
+      "mean_iou": 0.7855979530783189,
+      "lower_cvar_iou": 0.7225949684966154,
+      "mean_defects": 5.791666666666667,
+      "topology_free": 0.08333333333333333,
+      "mean_reward": 0.6662229530783189,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.6466973886328725
+    },
+    "ood": {
+      "mean_iou": 0.7373188755137229,
+      "lower_cvar_iou": 0.6659863076461083,
+      "mean_defects": 10.40625,
+      "topology_free": 0.08333333333333334,
+      "mean_reward": 0.6120063755137227,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.5863095238095238
+    }
+  },
+  "ridge": {
+    "mild": {
+      "mean_iou": 0.8197372579837862,
+      "lower_cvar_iou": 0.7998277493567172,
+      "mean_defects": 0.14583333333333334,
+      "topology_free": 0.8541666666666667,
+      "mean_reward": 0.8153622579837861,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.7708649468892261
+    },
+    "stress": {
+      "mean_iou": 0.7813201061383613,
+      "lower_cvar_iou": 0.7296908384520249,
+      "mean_defects": 1.6979166666666667,
+      "topology_free": 0.3645833333333333,
+      "mean_reward": 0.7347576061383614,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.6693017127799736
+    },
+    "ood": {
+      "mean_iou": 0.7446296083372773,
+      "lower_cvar_iou": 0.6871543910780317,
+      "mean_defects": 4.333333333333333,
+      "topology_free": 0.15625,
+      "mean_reward": 0.6674421083372772,
+      "accepted": 0,
+      "trials": 96,
+      "worst_iou": 0.6282383419689119
+    }
+  },
+  "legacy-ppo": {
+    "mild": {
+      "mean_iou": 0.8164759870042398,
+      "lower_cvar_iou": 0.7848414923874815,
+      "mean_defects": 0.13888888888888887,
+      "topology_free": 0.8611111111111112,
+      "mean_reward": 0.8123093203375733,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.6904761904761905
+    },
+    "stress": {
+      "mean_iou": 0.7650960526573582,
+      "lower_cvar_iou": 0.6981886947608271,
+      "mean_defects": 0.6145833333333334,
+      "topology_free": 0.5833333333333334,
+      "mean_reward": 0.7466585526573583,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.5510791366906475
+    },
+    "ood": {
+      "mean_iou": 0.7324226162365924,
+      "lower_cvar_iou": 0.6573590634319476,
+      "mean_defects": 1.3125,
+      "topology_free": 0.28125,
+      "mean_reward": 0.6937767829032592,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.5377094972067039
+    }
+  },
+  "history-ppo": {
+    "mild": {
+      "mean_iou": 0.8158513400511079,
+      "lower_cvar_iou": 0.790168705509914,
+      "mean_defects": 0.14236111111111113,
+      "topology_free": 0.857638888888889,
+      "mean_reward": 0.8115805067177746,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.6904761904761905
+    },
+    "stress": {
+      "mean_iou": 0.7682109986329388,
+      "lower_cvar_iou": 0.7122248246186103,
+      "mean_defects": 0.8020833333333334,
+      "topology_free": 0.5,
+      "mean_reward": 0.7441484986329389,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.5510791366906475
+    },
+    "ood": {
+      "mean_iou": 0.734867197104791,
+      "lower_cvar_iou": 0.6713853882965806,
+      "mean_defects": 1.6458333333333333,
+      "topology_free": 0.21875,
+      "mean_reward": 0.6869505304381242,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.5377094972067039
+    }
+  },
+  "risk-ppo": {
+    "mild": {
+      "mean_iou": 0.8164759870042398,
+      "lower_cvar_iou": 0.7848414923874815,
+      "mean_defects": 0.13888888888888887,
+      "topology_free": 0.8611111111111112,
+      "mean_reward": 0.8123093203375733,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.6904761904761905
+    },
+    "stress": {
+      "mean_iou": 0.7650960526573582,
+      "lower_cvar_iou": 0.6981886947608272,
+      "mean_defects": 0.6145833333333334,
+      "topology_free": 0.5833333333333334,
+      "mean_reward": 0.7466585526573583,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.5510791366906475
+    },
+    "ood": {
+      "mean_iou": 0.7324226162365924,
+      "lower_cvar_iou": 0.6573590634319476,
+      "mean_defects": 1.3125,
+      "topology_free": 0.28125,
+      "mean_reward": 0.6937767829032592,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.5377094972067039
+    }
+  },
+  "risk-no-curriculum": {
+    "mild": {
+      "mean_iou": 0.8164759870042398,
+      "lower_cvar_iou": 0.7848414923874815,
+      "mean_defects": 0.13888888888888887,
+      "topology_free": 0.8611111111111112,
+      "mean_reward": 0.8123093203375733,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.6904761904761905
+    },
+    "stress": {
+      "mean_iou": 0.7650960526573582,
+      "lower_cvar_iou": 0.6981886947608272,
+      "mean_defects": 0.6145833333333334,
+      "topology_free": 0.5833333333333334,
+      "mean_reward": 0.7466585526573583,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.5510791366906475
+    },
+    "ood": {
+      "mean_iou": 0.7324226162365924,
+      "lower_cvar_iou": 0.6573590634319476,
+      "mean_defects": 1.3125,
+      "topology_free": 0.28125,
+      "mean_reward": 0.6937767829032592,
+      "accepted": 0,
+      "trials": 288,
+      "worst_iou": 0.5377094972067039
+    }
+  }
+}

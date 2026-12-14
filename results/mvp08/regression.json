@@ -1,0 +1,33 @@
+{
+  "inherited_files": 193,
+  "identical_files": 188,
+  "changed_files": [
+    ".github/workflows/tests.yml",
+    "README.md",
+    "docs/sources.md",
+    "pyproject.toml",
+    "siliconzero/__init__.py"
+  ],
+  "missing_files": [],
+  "legacy_byte_identical": true,
+  "legacy_sha256": "e65772e81f83f3d36cf47aa2c91629408a8bcfdc2a75be547e837fb959d320b1",
+  "tested_seed_namespaces_disjoint": true,
+  "seed_namespace_sizes": {
+    "train": 23040,
+    "baseline": 1440,
+    "validation": 480,
+    "test": 480,
+    "mvp07_test": 192
+  },
+  "checkpoints": {
+    "history-ppo-81.pt": "b8fbb23381ceb99323e1ae0a4ed9fbf5f80c1b6153b0b1f137703cda79ef4613",
+    "history-ppo-82.pt": "ca7c494b5d4c93b4621aeb2d1577d11aeb40132bac85fcb5a29bd50bea5433de",
+    "history-ppo-83.pt": "8cb71b7bfc15b9c0d1bd270f52c53268bfa1de543463132d8947fbb822737637",
+    "risk-no-curriculum-81.pt": "1004865f9c65266bcdc7a5e991bfc5a6cd9223f205997336d1f121d36bb7b3da",
+    "risk-no-curriculum-82.pt": "a1f062b0158738645dc5b73d4919ce1b91fa55a7b7c7120cfd69675c4e63881c",
+    "risk-no-curriculum-83.pt": "3bc6e11e0ed45a5ae48bf887381f5c669f3550beb1b60ce883f9843acc84b77d",
+    "risk-ppo-81.pt": "f12addb8359077697410f3c23582715c5ad44261b7b5cf5244cc7b545d98f140",
+    "risk-ppo-82.pt": "2897b52484fde91cabcc7b7fbe6c73eab692dac73f32f53033d54dcdf8a23bfe",
+    "risk-ppo-83.pt": "35505f92aa0f1ad10485184e8cb03f0c0735116c3a99ce982e9d1d71bc3b2f60"
+  }
+}

@@ -1,3 +1,54 @@
+# SiliconZero — MVP 0.8 (0.8.0)
+
+Risk-sensitive, constrained PPO, explicit spatial history, randomised process domains, complete episode-boundary training checkpoints, and conventional regression control. All prior capabilities are preserved. Synthetic, uncalibrated research only.
+
+## Run MVP 0.8
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[test,learning,gym,interoperability]'
+python -m pytest -q -rs
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m siliconzero.robust_demo
+```
+
+Default benchmark: three variants × three seeds × 384 training episodes, 24 evaluation trials per tile and noise regime. Nine complete new checkpoints, archived PPO comparisons, fixed/feedback and ridge baselines, 4,896 held-out rollouts. `--episodes 40 --trials 4` is a smoke configuration; copy the supplied results before rerunning as the output is overwritten. See `docs/mvp-0.8-report.md` for findings and limitations.
+
+### Exact episode-boundary resume (new RiskPPO only)
+
+```python
+from siliconzero.core import synthetic_scenario
+from siliconzero.robust import HistoryEnv, train, RiskPPO
+
+target = synthetic_scenario(42).target
+envs = [('example', HistoryEnv(target, target))]
+# Keep the same total planned horizon, configuration, and ordered datasets.
+agent, session = train(envs, seed=81, episodes=128, stop=45, path='resume.pt')
+agent, session = train(envs, seed=81, episodes=128, resume='resume.pt', path='resume.pt')
+agent, session = RiskPPO.load('resume.pt')
+```
+
+Checkpoint includes model, Adam state, local Torch action RNG, NumPy minibatch and schedule RNG, dual variables, pending episodes, update counters, training trace and data/config fingerprints. Resume is exact on the tested CPU/software stack at completed episode boundaries, not mid-physical-transition or across arbitrary platforms. Old DQN/PPO checkpoints remain inference-only. Load trusted files only; the implementation uses `weights_only=True`.
+
+### Inference using a new checkpoint
+
+```python
+from siliconzero.robust import HistoryEnv, RiskPPO, Sensor
+from siliconzero.stochastic_demo import STRESS
+agent, _ = RiskPPO.load('results/mvp08/risk-ppo-81.pt')
+env = HistoryEnv(target, target)
+o = env.reset(1234, STRESS, Sensor())
+while o.stage != 2:
+    o, reward, done, info = env.step(agent.act(o)[0])
+print(info)
+```
+
+The example layout/mask is not the held-out benchmark. No physically calibrated spatial metrology is claimed. Constraint satisfaction is measured rather than guaranteed. All new greedy policies collapsed to fixed recipes in the benchmark, and none improved acceptance. External Gymnasium/gdstk/LithoBench/OpenILT verification remains blocked.
+
+---
+
+## Archived MVP 0.7 instructions and earlier APIs
+
 # SiliconZero — MVP 0.7 (0.7.0)
 
 Stochastic two-stage reinforcement learning: native PyTorch DQN and categorical PPO, tabular Q-learning, public observation contract, seeded curriculum, replay and inference checkpoints. Uncalibrated synthetic manufacturing research, not industrial validation.

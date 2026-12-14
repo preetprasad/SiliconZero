@@ -78,3 +78,10 @@ These public sources informed original adapter code; no downloaded LithoBench da
 - Mnih et al. (2015), Human-level control through deep reinforcement learning. https://doi.org/10.1038/nature14236 — replay, target network and DQN.
 - Schulman et al. (2017), Proximal Policy Optimization Algorithms. https://arxiv.org/abs/1707.06347 — clipped categorical policy objective. This release uses two-step Monte Carlo advantages, not GAE.
 - Haarnoja et al. (2018), Soft Actor-Critic. https://arxiv.org/abs/1801.01290 — deferred continuous-action method; no implementation claim.
+
+## MVP 0.8 — constrained and tail-risk objectives
+
+- Rockafellar and Uryasev (2000), Optimization of Conditional Value-at-Risk, https://doi.org/10.21314/JOR.2000.038 — quantile/shortfall representation, adapted to lower-tail reward.
+- Achiam et al. (2017), Constrained Policy Optimization, https://proceedings.mlr.press/v70/achiam17a.html — CMDP motivation. Our implementation uses projected primal-dual PPO, NOT the CPO algorithm or its guarantees.
+- Schulman et al. (2017), https://arxiv.org/abs/1707.06347 — inherited clipped policy objective.
+The sensor, distribution ranges, constraints and training hyperparameters are illustrative engineering choices, not experimentally calibrated settings.
