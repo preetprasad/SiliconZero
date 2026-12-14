@@ -1,0 +1,247 @@
+{
+  "external_validation": false,
+  "scope": "same MVP09 synthetic test designs, fresh disturbance seeds; exploratory retrospective diagnostics, not unseen designs",
+  "trials_per_tile": 3,
+  "controls": {
+    "legacy": 5,
+    "dose": 12,
+    "joint": 28,
+    "sobol_power": 4,
+    "sobol_seed": 1001,
+    "bounds": {
+      "dose": [
+        0.65,
+        1.6
+      ],
+      "focus_nm": [
+        -120,
+        120
+      ],
+      "x_nm": [
+        -20,
+        20
+      ],
+      "y_nm": [
+        -20,
+        20
+      ]
+    },
+    "etch_indices": [
+      0,
+      1,
+      2
+    ]
+  },
+  "counts": {
+    "planning_exposures": 448,
+    "planning_recipes": 1344,
+    "diagnostic_exposures": 4032,
+    "diagnostic_recipes": 12096,
+    "deployment_exposures": 288,
+    "deployment_recipes": 288
+  },
+  "summary": {
+    "legacy-hindsight": {
+      "mild": {
+        "n": 48,
+        "mean_iou": 0.759107775835175,
+        "max_iou": 0.8841512469831054,
+        "min_iou": 0.4622395833333333,
+        "pooled_cvar10": 0.48247747978626837,
+        "mean_defects": 2.9791666666666665,
+        "topology_free": 0.20833333333333334,
+        "any_pass": 0
+      },
+      "stress": {
+        "n": 48,
+        "mean_iou": 0.7000932878081653,
+        "max_iou": 0.8423326133909287,
+        "min_iou": 0.431758530183727,
+        "pooled_cvar10": 0.47132468473680106,
+        "mean_defects": 8.083333333333334,
+        "topology_free": 0.041666666666666664,
+        "any_pass": 0
+      },
+      "ood": {
+        "n": 48,
+        "mean_iou": 0.6680720996416752,
+        "max_iou": 0.8199697428139183,
+        "min_iou": 0.4027237354085603,
+        "pooled_cvar10": 0.4596928151661855,
+        "mean_defects": 7.958333333333333,
+        "topology_free": 0.22916666666666666,
+        "any_pass": 0
+      }
+    },
+    "dose-hindsight": {
+      "mild": {
+        "n": 48,
+        "mean_iou": 0.7625802121381152,
+        "max_iou": 0.8863070539419087,
+        "min_iou": 0.4622395833333333,
+        "pooled_cvar10": 0.48247747978626837,
+        "mean_defects": 2.7083333333333335,
+        "topology_free": 0.2708333333333333,
+        "any_pass": 0
+      },
+      "stress": {
+        "n": 48,
+        "mean_iou": 0.7059669998897832,
+        "max_iou": 0.8532786885245902,
+        "min_iou": 0.431758530183727,
+        "pooled_cvar10": 0.47132468473680106,
+        "mean_defects": 7.0625,
+        "topology_free": 0.10416666666666667,
+        "any_pass": 0
+      },
+      "ood": {
+        "n": 48,
+        "mean_iou": 0.6737957681525822,
+        "max_iou": 0.8352849336455894,
+        "min_iou": 0.4234527687296417,
+        "pooled_cvar10": 0.47153053857340543,
+        "mean_defects": 7.0625,
+        "topology_free": 0.25,
+        "any_pass": 0
+      }
+    },
+    "joint-hindsight": {
+      "mild": {
+        "n": 48,
+        "mean_iou": 0.7640431963500299,
+        "max_iou": 0.8949070331447049,
+        "min_iou": 0.4622395833333333,
+        "pooled_cvar10": 0.48247747978626837,
+        "mean_defects": 2.6458333333333335,
+        "topology_free": 0.2916666666666667,
+        "any_pass": 0
+      },
+      "stress": {
+        "n": 48,
+        "mean_iou": 0.719101132439209,
+        "max_iou": 0.8532786885245902,
+        "min_iou": 0.431758530183727,
+        "pooled_cvar10": 0.47132468473680106,
+        "mean_defects": 6.666666666666667,
+        "topology_free": 0.125,
+        "any_pass": 0
+      },
+      "ood": {
+        "n": 48,
+        "mean_iou": 0.6924585114459036,
+        "max_iou": 0.8352849336455894,
+        "min_iou": 0.423728813559322,
+        "pooled_cvar10": 0.4733086738906962,
+        "mean_defects": 6.5625,
+        "topology_free": 0.22916666666666666,
+        "any_pass": 0
+      }
+    },
+    "adam-fixed": {
+      "mild": {
+        "n": 48,
+        "mean_iou": 0.7590234580240424,
+        "max_iou": 0.8841512469831054,
+        "min_iou": 0.4622395833333333,
+        "pooled_cvar10": 0.4823372152614932,
+        "mean_defects": 3.0208333333333335,
+        "topology_free": 0.20833333333333334,
+        "any_pass": 0
+      },
+      "stress": {
+        "n": 48,
+        "mean_iou": 0.6934217741651553,
+        "max_iou": 0.8423326133909287,
+        "min_iou": 0.41365461847389556,
+        "pooled_cvar10": 0.4541766249478364,
+        "mean_defects": 11.020833333333334,
+        "topology_free": 0.0,
+        "any_pass": 0
+      },
+      "ood": {
+        "n": 48,
+        "mean_iou": 0.6485159105259166,
+        "max_iou": 0.8199697428139183,
+        "min_iou": 0.35868187579214195,
+        "pooled_cvar10": 0.426080990412265,
+        "mean_defects": 18.25,
+        "topology_free": 0.0,
+        "any_pass": 0
+      }
+    },
+    "nominal-plan": {
+      "mild": {
+        "n": 48,
+        "mean_iou": 0.7431672767023182,
+        "max_iou": 0.8848039215686274,
+        "min_iou": 0.4622395833333333,
+        "pooled_cvar10": 0.4823372152614932,
+        "mean_defects": 2.5625,
+        "topology_free": 0.3125,
+        "any_pass": 0
+      },
+      "stress": {
+        "n": 48,
+        "mean_iou": 0.6799249004791169,
+        "max_iou": 0.8382913806254767,
+        "min_iou": 0.41365461847389556,
+        "pooled_cvar10": 0.4541766249478364,
+        "mean_defects": 9.770833333333334,
+        "topology_free": 0.020833333333333332,
+        "any_pass": 0
+      },
+      "ood": {
+        "n": 48,
+        "mean_iou": 0.6349813755328024,
+        "max_iou": 0.8199697428139183,
+        "min_iou": 0.35868187579214195,
+        "pooled_cvar10": 0.426080990412265,
+        "mean_defects": 15.666666666666666,
+        "topology_free": 0.020833333333333332,
+        "any_pass": 0
+      }
+    }
+  },
+  "seconds": 12.17856759899999,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "noise": {
+    "mild": {
+      "focus_sd_nm": 40.0,
+      "dose_log_sd": 0.035,
+      "overlay_sd_nm": 4.0,
+      "spatial_dose_log_sd": 0.025,
+      "dose_corr_nm": 80.0,
+      "threshold_log_sd": 0.025,
+      "threshold_corr_nm": 40.0,
+      "photons_per_unit": 400.0,
+      "metrology_ratio_sd": 0.025,
+      "overlay_boundary": "zero"
+    },
+    "stress": {
+      "focus_sd_nm": 85.0,
+      "dose_log_sd": 0.08,
+      "overlay_sd_nm": 10.0,
+      "spatial_dose_log_sd": 0.06,
+      "dose_corr_nm": 80.0,
+      "threshold_log_sd": 0.07,
+      "threshold_corr_nm": 40.0,
+      "photons_per_unit": 100.0,
+      "metrology_ratio_sd": 0.06,
+      "overlay_boundary": "zero"
+    },
+    "ood": {
+      "focus_sd_nm": 110.0,
+      "dose_log_sd": 0.1,
+      "overlay_sd_nm": 13.0,
+      "spatial_dose_log_sd": 0.08,
+      "dose_corr_nm": 80.0,
+      "threshold_log_sd": 0.09,
+      "threshold_corr_nm": 40.0,
+      "photons_per_unit": 60.0,
+      "metrology_ratio_sd": 0.08,
+      "overlay_boundary": "zero"
+    }
+  },
+  "caveat": "Finite sampled controls, not a proof of continuous-space infeasibility. Hindsight methods are not deployable. Pooled CVaR differs from earlier within-layout CVaR. No physical calibration."
+}

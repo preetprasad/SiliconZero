@@ -1,0 +1,16 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "shapely": "2.1.2",
+    "Pillow": "12.3.0",
+    "torch": "2.10.0+cpu",
+    "gymnasium": null,
+    "gdstk": null,
+    "pytest": "9.0.2"
+  },
+  "external_validation": false,
+  "note": "Installed distributions only; external datasets and kernels require separate verification."
+}

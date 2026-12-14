@@ -1,0 +1,16 @@
+{
+  "canvas_count": 6,
+  "initial_iou": "77.09%",
+  "sample_count": 16,
+  "updated_iou": "66.08%",
+  "updated_settings": "Recorded seed 5693503048523750805 \u00b7 Dose 1.481 \u00b7 Focus 0.0 nm \u00b7 Alignment (0.0, 0.0) nm \u00b7 Etch 0 nm",
+  "second_sample_iou": "68.38%",
+  "benchmark_rows": 5,
+  "recipe_cells": 15,
+  "policy_options": 26,
+  "mobile_no_horizontal_overflow": true,
+  "page_errors": [],
+  "network_requests": [],
+  "method": "Chromium set_content; file URL blocked by runtime administrator",
+  "passed": true
+}

@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/siliconzero-mvp10
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: siliconzero-research
+  Building wheel for siliconzero-research (pyproject.toml): started
+  Building wheel for siliconzero-research (pyproject.toml): finished with status 'done'
+  Created wheel for siliconzero-research: filename=siliconzero_research-1.0.0-py3-none-any.whl size=95388 sha256=c69574691356a5ddf8f8e682ae3567a19c9156bdb6d53cc0cd34a0596e6f0e79
+  Stored in directory: /tmp/pip-ephem-wheel-cache-clkji00m/wheels/69/d5/6a/ea38d0bbdf24215b422657dba6d2a3cc29fa317ae2d56dfff8
+Successfully built siliconzero-research
