@@ -1,0 +1,209 @@
+[
+  {
+    "method": "initial-fixed",
+    "seed": null,
+    "recipes": [
+      {
+        "dose": 4,
+        "etch": 1,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "adam-fixed",
+    "seed": null,
+    "recipes": [
+      {
+        "dose": 4,
+        "etch": 1,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "validation-fixed",
+    "seed": null,
+    "recipes": [
+      {
+        "dose": 3,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "feedback",
+    "seed": null,
+    "recipes": [
+      {
+        "dose": 4,
+        "etch": 0,
+        "count": 26
+      },
+      {
+        "dose": 4,
+        "etch": 1,
+        "count": 254
+      },
+      {
+        "dose": 4,
+        "etch": 2,
+        "count": 8
+      }
+    ]
+  },
+  {
+    "method": "ridge",
+    "seed": null,
+    "recipes": [
+      {
+        "dose": 3,
+        "etch": 0,
+        "count": 1
+      },
+      {
+        "dose": 3,
+        "etch": 1,
+        "count": 68
+      },
+      {
+        "dose": 3,
+        "etch": 2,
+        "count": 219
+      }
+    ]
+  },
+  {
+    "method": "legacy-ppo",
+    "seed": 71,
+    "recipes": [
+      {
+        "dose": 3,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "legacy-ppo",
+    "seed": 72,
+    "recipes": [
+      {
+        "dose": 2,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "legacy-ppo",
+    "seed": 73,
+    "recipes": [
+      {
+        "dose": 2,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "history-ppo",
+    "seed": 81,
+    "recipes": [
+      {
+        "dose": 2,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "history-ppo",
+    "seed": 82,
+    "recipes": [
+      {
+        "dose": 3,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "history-ppo",
+    "seed": 83,
+    "recipes": [
+      {
+        "dose": 3,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "risk-ppo",
+    "seed": 81,
+    "recipes": [
+      {
+        "dose": 2,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "risk-ppo",
+    "seed": 82,
+    "recipes": [
+      {
+        "dose": 2,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "risk-ppo",
+    "seed": 83,
+    "recipes": [
+      {
+        "dose": 3,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "risk-no-curriculum",
+    "seed": 81,
+    "recipes": [
+      {
+        "dose": 2,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "risk-no-curriculum",
+    "seed": 82,
+    "recipes": [
+      {
+        "dose": 2,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  },
+  {
+    "method": "risk-no-curriculum",
+    "seed": 83,
+    "recipes": [
+      {
+        "dose": 3,
+        "etch": 2,
+        "count": 288
+      }
+    ]
+  }
+]

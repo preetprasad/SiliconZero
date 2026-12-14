@@ -1,0 +1,12 @@
+{
+  "changed_baseline_files": [
+    "README.md",
+    "docs/sources.md",
+    "pyproject.toml",
+    "siliconzero/__init__.py",
+    "siliconzero/provenance.py"
+  ],
+  "removed_baseline_files": [],
+  "legacy_replay_sha256": "e65772e81f83f3d36cf47aa2c91629408a8bcfdc2a75be547e837fb959d320b1",
+  "legacy_byte_identical": true
+}

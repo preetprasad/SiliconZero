@@ -1,0 +1,54 @@
+{
+  "model": "uncalibrated coherent imaging + threshold + lateral etch proxy",
+  "train_seed_range": [
+    0,
+    999
+  ],
+  "test_seed_range": [
+    10000,
+    10199
+  ],
+  "episodes_per_q_seed": 2000,
+  "fixed_recipe_tuned_on_first_100_training_seeds": {
+    "relative_dose": 1.6,
+    "bias_px": 0
+  },
+  "results": {
+    "nominal": {
+      "mean_iou": 0.5989148088408698,
+      "p05_iou": 0.0,
+      "n": 200
+    },
+    "tuned_fixed": {
+      "mean_iou": 0.7125204812731666,
+      "p05_iou": 0.07623456790123465,
+      "n": 200
+    },
+    "area_feedback": {
+      "mean_iou": 0.7292000011148403,
+      "p05_iou": 0.21990740740740766,
+      "n": 200
+    },
+    "random": {
+      "mean_iou": 0.530061708533748,
+      "p05_iou": 0.0,
+      "n": 200
+    },
+    "q_learning_11": {
+      "mean_iou": 0.645366356107718,
+      "p05_iou": 0.0,
+      "n": 200
+    },
+    "q_learning_22": {
+      "mean_iou": 0.6198423971899871,
+      "p05_iou": 0.0,
+      "n": 200
+    },
+    "q_learning_33": {
+      "mean_iou": 0.7018564792977162,
+      "p05_iou": 0.18952618453865358,
+      "n": 200
+    }
+  },
+  "caution": "Smoke test on synthetic layouts; not a physical process result or scientific comparison at equal compute budgets."
+}

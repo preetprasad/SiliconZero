@@ -1,0 +1,885 @@
+{
+  "source_sha256": "8e8296a8752e2b2046eba61eae953398dfc5e7da6cb8096f760789788ea291c8",
+  "dbu_nm": 1.0,
+  "cells": [
+    "UNIT",
+    "PAIR",
+    "TOP"
+  ],
+  "top": [
+    "TOP"
+  ],
+  "flattened_polygons": 11,
+  "window_nm": [
+    0,
+    0,
+    1280,
+    1280
+  ],
+  "area_threshold": 0.5,
+  "layer_mapping": {
+    "1/0": "active: silicon",
+    "2/7": "contact: metal"
+  },
+  "caution": "Synthetic geometry, uncalibrated F0 optics; no electrical or fabrication validation.",
+  "resolutions": [
+    {
+      "pixel_nm": 40.0,
+      "layers": {
+        "active": {
+          "vector_nm2": 143200.0,
+          "integrated_area_nm2": 143200.0,
+          "center_area_nm2": 184000.0,
+          "thresholded_area_nm2": 174400.0,
+          "center_vs_area_iou": 0.9478260869565217
+        },
+        "contact": {
+          "vector_nm2": 30000.0,
+          "integrated_area_nm2": 30000.0,
+          "center_area_nm2": 41600.0,
+          "thresholded_area_nm2": 32000.0,
+          "center_vs_area_iou": 0.7692307692307693
+        }
+      }
+    },
+    {
+      "pixel_nm": 20.0,
+      "layers": {
+        "active": {
+          "vector_nm2": 143200.0,
+          "integrated_area_nm2": 143200.0,
+          "center_area_nm2": 143200.0,
+          "thresholded_area_nm2": 143200.0,
+          "center_vs_area_iou": 1.0
+        },
+        "contact": {
+          "vector_nm2": 30000.0,
+          "integrated_area_nm2": 30000.0,
+          "center_area_nm2": 36000.0,
+          "thresholded_area_nm2": 36000.0,
+          "center_vs_area_iou": 1.0
+        }
+      },
+      "recipes": [
+        {
+          "dose_index": 0,
+          "etch_index": 0,
+          "iou": 0.019444444444444445,
+          "mismatch_pixels": 353,
+          "missing_pixels": 351,
+          "extra_pixels": 2,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 1,
+            "missing_components": 5,
+            "split_components": 0,
+            "merged_components": 0,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 0,
+          "etch_index": 1,
+          "iou": 0.046831955922865015,
+          "mismatch_pixels": 346,
+          "missing_pixels": 341,
+          "extra_pixels": 5,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 1,
+            "missing_components": 5,
+            "split_components": 0,
+            "merged_components": 0,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 0,
+          "etch_index": 2,
+          "iou": 0.08174386920980926,
+          "mismatch_pixels": 337,
+          "missing_pixels": 328,
+          "extra_pixels": 9,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 1,
+            "missing_components": 5,
+            "split_components": 0,
+            "merged_components": 0,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 1,
+          "etch_index": 0,
+          "iou": 0.0673854447439353,
+          "mismatch_pixels": 346,
+          "missing_pixels": 333,
+          "extra_pixels": 13,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 3,
+            "missing_components": 2,
+            "split_components": 0,
+            "merged_components": 1,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 1,
+          "etch_index": 1,
+          "iou": 0.14987080103359174,
+          "mismatch_pixels": 329,
+          "missing_pixels": 300,
+          "extra_pixels": 29,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 4,
+            "missing_components": 0,
+            "split_components": 0,
+            "merged_components": 2,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 1,
+          "etch_index": 2,
+          "iou": 0.25307125307125306,
+          "mismatch_pixels": 304,
+          "missing_pixels": 255,
+          "extra_pixels": 49,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 4,
+            "missing_components": 0,
+            "split_components": 0,
+            "merged_components": 2,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 2,
+          "etch_index": 0,
+          "iou": 0.15762273901808785,
+          "mismatch_pixels": 326,
+          "missing_pixels": 297,
+          "extra_pixels": 29,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 4,
+            "missing_components": 0,
+            "split_components": 0,
+            "merged_components": 2,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 2,
+          "etch_index": 1,
+          "iou": 0.2995049504950495,
+          "mismatch_pixels": 283,
+          "missing_pixels": 237,
+          "extra_pixels": 46,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 4,
+            "missing_components": 0,
+            "split_components": 0,
+            "merged_components": 2,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 2,
+          "etch_index": 2,
+          "iou": 0.4372093023255814,
+          "mismatch_pixels": 242,
+          "missing_pixels": 170,
+          "extra_pixels": 72,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 4,
+            "missing_components": 0,
+            "split_components": 0,
+            "merged_components": 2,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 3,
+          "etch_index": 0,
+          "iou": 0.27889447236180903,
+          "mismatch_pixels": 287,
+          "missing_pixels": 247,
+          "extra_pixels": 40,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 4,
+            "missing_components": 0,
+            "split_components": 0,
+            "merged_components": 2,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 3,
+          "etch_index": 1,
+          "iou": 0.441527446300716,
+          "mismatch_pixels": 234,
+          "missing_pixels": 173,
+          "extra_pixels": 61,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 4,
+            "missing_components": 0,
+            "split_components": 0,
+            "merged_components": 2,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 3,
+          "etch_index": 2,
+          "iou": 0.5611353711790393,
+          "mismatch_pixels": 201,
+          "missing_pixels": 101,
+          "extra_pixels": 100,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 4,
+            "missing_components": 0,
+            "split_components": 0,
+            "merged_components": 2,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 4,
+          "etch_index": 0,
+          "iou": 0.40540540540540543,
+          "mismatch_pixels": 242,
+          "missing_pixels": 193,
+          "extra_pixels": 49,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 4,
+            "missing_components": 0,
+            "split_components": 0,
+            "merged_components": 2,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 4,
+          "etch_index": 1,
+          "iou": 0.5535307517084282,
+          "mismatch_pixels": 196,
+          "missing_pixels": 115,
+          "extra_pixels": 81,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 4,
+            "missing_components": 0,
+            "split_components": 0,
+            "merged_components": 2,
+            "extraneous_components": 0
+          }
+        },
+        {
+          "dose_index": 4,
+          "etch_index": 2,
+          "iou": 0.6127744510978044,
+          "mismatch_pixels": 194,
+          "missing_pixels": 51,
+          "extra_pixels": 143,
+          "topology": {
+            "target_components": 6,
+            "printed_components": 4,
+            "missing_components": 0,
+            "split_components": 0,
+            "merged_components": 2,
+            "extraneous_components": 0
+          }
+        }
+      ],
+      "best": {
+        "dose_index": 4,
+        "etch_index": 2,
+        "iou": 0.6127744510978044,
+        "mismatch_pixels": 194,
+        "missing_pixels": 51,
+        "extra_pixels": 143,
+        "topology": {
+          "target_components": 6,
+          "printed_components": 4,
+          "missing_components": 0,
+          "split_components": 0,
+          "merged_components": 2,
+          "extraneous_components": 0
+        }
+      },
+      "best_provenance": {
+        "inputs": {
+          "schema_version": "1.0",
+          "model_id": "f0-coherent-threshold-morphology-v1",
+          "config": {
+            "grid": {
+              "rows": 64,
+              "cols": 64,
+              "pixel_nm": 20.0
+            },
+            "optics": {
+              "wavelength_nm": 193.0,
+              "numerical_aperture": 0.75,
+              "pixel_nm": 20.0,
+              "resist_threshold": 0.35
+            }
+          },
+          "scenario": {
+            "seed": 42,
+            "family": 0,
+            "disturbance": {
+              "focus_nm": 0.0,
+              "dose_multiplier": 1.0
+            },
+            "target_sha256": "071c92702f306a29bd51259dfab0e7bf7d656bdf6f0fb638977548267386769a"
+          },
+          "units": {
+            "length": "nm",
+            "focus": "nm",
+            "pixel": "nm",
+            "dose": "relative dimensionless",
+            "etch_bias": "pixels",
+            "intensity": "relative dimensionless"
+          },
+          "model_status": "uncalibrated educational F0"
+        },
+        "input_sha256": "70c49e80687b2ba11d8c96f19d4c91971b1d5bee6587d82b9fdf928f7d8951ff",
+        "actions": {
+          "exposure_index": 4,
+          "etch_index": 2
+        },
+        "run_sha256": "a80fa221a08b1b66a7769df2e6539d29406b00975f847472add57bef061c8aea",
+        "final_sha256": "f48f137ff18804561644e6d5cde30ec2c77a8c9c3648d90918afeb97da246e71",
+        "software": {
+          "siliconzero": "0.2.0",
+          "python": "3.13.5",
+          "numpy": "2.3.5",
+          "scipy": "1.17.0",
+          "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+        }
+      },
+      "process_window": {
+        "acceptance": {
+          "min_iou": 0.9,
+          "require_component_match": true
+        },
+        "recipe": {
+          "relative_dose": 1.6,
+          "bias_px": 1
+        },
+        "corner_count": 25,
+        "passing_corners": 0,
+        "passing_fraction": 0.0,
+        "worst_iou": 0.47533632286995514,
+        "corners": [
+          {
+            "focus_nm": -160.0,
+            "dose_multiplier": 0.8,
+            "geometry": {
+              "iou": 0.47533632286995514,
+              "mismatch_pixels": 234,
+              "missing_pixels": 146,
+              "extra_pixels": 88
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": -160.0,
+            "dose_multiplier": 0.9,
+            "geometry": {
+              "iou": 0.5320910973084886,
+              "mismatch_pixels": 226,
+              "missing_pixels": 101,
+              "extra_pixels": 125
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 3,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 1,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": -160.0,
+            "dose_multiplier": 1.0,
+            "geometry": {
+              "iou": 0.5725490196078431,
+              "mismatch_pixels": 218,
+              "missing_pixels": 66,
+              "extra_pixels": 152
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 3,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 1,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": -160.0,
+            "dose_multiplier": 1.1,
+            "geometry": {
+              "iou": 0.5748613678373382,
+              "mismatch_pixels": 230,
+              "missing_pixels": 47,
+              "extra_pixels": 183
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 2,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 1,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": -160.0,
+            "dose_multiplier": 1.2,
+            "geometry": {
+              "iou": 0.5731922398589065,
+              "mismatch_pixels": 242,
+              "missing_pixels": 33,
+              "extra_pixels": 209
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 2,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 1,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": -80.0,
+            "dose_multiplier": 0.8,
+            "geometry": {
+              "iou": 0.5275938189845475,
+              "mismatch_pixels": 214,
+              "missing_pixels": 119,
+              "extra_pixels": 95
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": -80.0,
+            "dose_multiplier": 0.9,
+            "geometry": {
+              "iou": 0.5995717344753747,
+              "mismatch_pixels": 187,
+              "missing_pixels": 78,
+              "extra_pixels": 109
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": -80.0,
+            "dose_multiplier": 1.0,
+            "geometry": {
+              "iou": 0.6144578313253012,
+              "mismatch_pixels": 192,
+              "missing_pixels": 52,
+              "extra_pixels": 140
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": -80.0,
+            "dose_multiplier": 1.1,
+            "geometry": {
+              "iou": 0.6072106261859582,
+              "mismatch_pixels": 207,
+              "missing_pixels": 38,
+              "extra_pixels": 169
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": -80.0,
+            "dose_multiplier": 1.2,
+            "geometry": {
+              "iou": 0.5858407079646017,
+              "mismatch_pixels": 234,
+              "missing_pixels": 27,
+              "extra_pixels": 207
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 2,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 1,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 0.0,
+            "dose_multiplier": 0.8,
+            "geometry": {
+              "iou": 0.5557986870897156,
+              "mismatch_pixels": 203,
+              "missing_pixels": 104,
+              "extra_pixels": 99
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 0.0,
+            "dose_multiplier": 0.9,
+            "geometry": {
+              "iou": 0.6140724946695096,
+              "mismatch_pixels": 181,
+              "missing_pixels": 70,
+              "extra_pixels": 111
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 0.0,
+            "dose_multiplier": 1.0,
+            "geometry": {
+              "iou": 0.6127744510978044,
+              "mismatch_pixels": 194,
+              "missing_pixels": 51,
+              "extra_pixels": 143
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 0.0,
+            "dose_multiplier": 1.1,
+            "geometry": {
+              "iou": 0.6114285714285714,
+              "mismatch_pixels": 204,
+              "missing_pixels": 37,
+              "extra_pixels": 167
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 0.0,
+            "dose_multiplier": 1.2,
+            "geometry": {
+              "iou": 0.5913978494623656,
+              "mismatch_pixels": 228,
+              "missing_pixels": 28,
+              "extra_pixels": 200
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 3,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 80.0,
+            "dose_multiplier": 0.8,
+            "geometry": {
+              "iou": 0.5275938189845475,
+              "mismatch_pixels": 214,
+              "missing_pixels": 119,
+              "extra_pixels": 95
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 80.0,
+            "dose_multiplier": 0.9,
+            "geometry": {
+              "iou": 0.5995717344753747,
+              "mismatch_pixels": 187,
+              "missing_pixels": 78,
+              "extra_pixels": 109
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 80.0,
+            "dose_multiplier": 1.0,
+            "geometry": {
+              "iou": 0.6144578313253012,
+              "mismatch_pixels": 192,
+              "missing_pixels": 52,
+              "extra_pixels": 140
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 80.0,
+            "dose_multiplier": 1.1,
+            "geometry": {
+              "iou": 0.6072106261859582,
+              "mismatch_pixels": 207,
+              "missing_pixels": 38,
+              "extra_pixels": 169
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 80.0,
+            "dose_multiplier": 1.2,
+            "geometry": {
+              "iou": 0.5858407079646017,
+              "mismatch_pixels": 234,
+              "missing_pixels": 27,
+              "extra_pixels": 207
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 2,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 1,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 160.0,
+            "dose_multiplier": 0.8,
+            "geometry": {
+              "iou": 0.47533632286995514,
+              "mismatch_pixels": 234,
+              "missing_pixels": 146,
+              "extra_pixels": 88
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 4,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 2,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 160.0,
+            "dose_multiplier": 0.9,
+            "geometry": {
+              "iou": 0.5320910973084886,
+              "mismatch_pixels": 226,
+              "missing_pixels": 101,
+              "extra_pixels": 125
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 3,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 1,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 160.0,
+            "dose_multiplier": 1.0,
+            "geometry": {
+              "iou": 0.5725490196078431,
+              "mismatch_pixels": 218,
+              "missing_pixels": 66,
+              "extra_pixels": 152
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 3,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 1,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 160.0,
+            "dose_multiplier": 1.1,
+            "geometry": {
+              "iou": 0.5748613678373382,
+              "mismatch_pixels": 230,
+              "missing_pixels": 47,
+              "extra_pixels": 183
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 2,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 1,
+              "extraneous_components": 0
+            },
+            "passed": false
+          },
+          {
+            "focus_nm": 160.0,
+            "dose_multiplier": 1.2,
+            "geometry": {
+              "iou": 0.5731922398589065,
+              "mismatch_pixels": 242,
+              "missing_pixels": 33,
+              "extra_pixels": 209
+            },
+            "topology": {
+              "target_components": 6,
+              "printed_components": 2,
+              "missing_components": 0,
+              "split_components": 0,
+              "merged_components": 1,
+              "extraneous_components": 0
+            },
+            "passed": false
+          }
+        ],
+        "caution": "Deterministic grid coverage, not statistical yield or electrical verification."
+      }
+    },
+    {
+      "pixel_nm": 10.0,
+      "layers": {
+        "active": {
+          "vector_nm2": 143200.0,
+          "integrated_area_nm2": 143200.0,
+          "center_area_nm2": 143200.0,
+          "thresholded_area_nm2": 143200.0,
+          "center_vs_area_iou": 1.0
+        },
+        "contact": {
+          "vector_nm2": 30000.0,
+          "integrated_area_nm2": 30000.0,
+          "center_area_nm2": 30000.0,
+          "thresholded_area_nm2": 30000.0,
+          "center_vs_area_iou": 1.0
+        }
+      }
+    }
+  ]
+}

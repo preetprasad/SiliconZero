@@ -1,0 +1,14 @@
+{
+  "inherited_files": 154,
+  "byte_identical": 150,
+  "changed": [
+    "README.md",
+    "docs/sources.md",
+    "pyproject.toml",
+    "siliconzero/__init__.py"
+  ],
+  "removed": [],
+  "legacy_replay_equal": true,
+  "legacy_sha256": "e65772e81f83f3d36cf47aa2c91629408a8bcfdc2a75be547e837fb959d320b1",
+  "baseline_archive_sha256": "422d104638b2bbb5b9d7dc543c04a704f66646c9ddfacb7b0cbeffcffa28636b"
+}

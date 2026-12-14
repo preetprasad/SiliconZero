@@ -1,0 +1,26 @@
+name: Tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.10', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -e '.[test,gym,interoperability]'
+      - run: python -c 'import gymnasium, gdstk; print(gymnasium.__version__, gdstk.__version__)'
+      - run: python -m pytest -q -rs
+  learning:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e '.[test,learning]'
+      - run: python -c 'import torch; print(torch.__version__)'
+      - run: python -m pytest tests/test_learning.py tests/test_robust.py tests/test_science.py -q

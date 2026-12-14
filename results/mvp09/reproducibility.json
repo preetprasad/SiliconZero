@@ -1,0 +1,10 @@
+{
+  "dataset_regeneration": "exact",
+  "mask_integrity": "verified",
+  "aggregate_recomputation": "exact",
+  "policy_audit_recomputation": "exact",
+  "prior_duplicate_check": "verified against MVP07 target archive",
+  "full_benchmark_rerun": false,
+  "high_budget_training_replay": true,
+  "small_seeded_training_replay": "tested in pytest"
+}

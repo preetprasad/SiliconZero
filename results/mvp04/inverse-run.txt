@@ -1,0 +1,12 @@
+gds_hierarchy tile_target nom 0.7081 worst 0.6307 mean 0.6827 pass 0
+gds_hierarchy nominal_adam nom 0.76 worst 0.6536 mean 0.74 pass 0
+gds_hierarchy robust_gd nom 0.7801 worst 0.5028 mean 0.7102 pass 0
+gds_hierarchy robust_adam nom 0.7066 worst 0.621 mean 0.6825 pass 0
+gds_hierarchy robust_gp_ei nom 0.7081 worst 0.6307 mean 0.6827 pass 0
+gds_hierarchy constrained_binary nom 0.8446 worst 0.6061 mean 0.7889 pass 0
+synthetic_elbows tile_target nom 0.7759 worst 0.7234 mean 0.7699 pass 0
+synthetic_elbows nominal_adam nom 0.9202 worst 0.8167 mean 0.877 pass 5
+synthetic_elbows robust_gd nom 0.9023 worst 0.8209 mean 0.8776 pass 10
+synthetic_elbows robust_adam nom 0.9127 worst 0.8372 mean 0.8823 pass 9
+synthetic_elbows robust_gp_ei nom 0.8354 worst 0.7742 mean 0.8274 pass 0
+synthetic_elbows constrained_binary nom 0.9584 worst 0.8037 mean 0.9053 pass 15

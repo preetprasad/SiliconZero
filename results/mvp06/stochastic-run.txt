@@ -1,0 +1,8 @@
+mild synthetic_d03_t0 done
+mild synthetic_d03_t1 done
+mild synthetic_d05_t0 done
+mild synthetic_d05_t1 done
+stress synthetic_d03_t0 done
+stress synthetic_d03_t1 done
+stress synthetic_d05_t0 done
+stress synthetic_d05_t1 done

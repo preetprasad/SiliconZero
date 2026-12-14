@@ -1,0 +1,492 @@
+{
+  "risk-low": {
+    "mild": {
+      "iou": {
+        "mean": 0.016490918851784997,
+        "interval": [
+          0.003808847400377234,
+          0.02670534967390501
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": -0.22048611111111108,
+        "interval": [
+          -0.4930989583333333,
+          0.029513888888888895
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "stress": {
+      "iou": {
+        "mean": 0.015324025075006709,
+        "interval": [
+          0.007044494733555997,
+          0.02227975704296434
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": -0.4166666666666667,
+        "interval": [
+          -0.6006944444444444,
+          -0.21354166666666666
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "ood": {
+      "iou": {
+        "mean": 0.013739384000780305,
+        "interval": [
+          0.00753882639114416,
+          0.01921591975996098
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": -0.5677083333333334,
+        "interval": [
+          -0.7309027777777777,
+          -0.3923611111111111
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    }
+  },
+  "no-metrology": {
+    "mild": {
+      "iou": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "stress": {
+      "iou": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "ood": {
+      "iou": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    }
+  },
+  "coarse": {
+    "mild": {
+      "iou": {
+        "mean": 0.01954392281197325,
+        "interval": [
+          -0.010829904720385601,
+          0.049415037347223974
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": -0.3576388888888889,
+        "interval": [
+          -0.9046006944444444,
+          0.1998697916666655
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "stress": {
+      "iou": {
+        "mean": 0.01886631523108615,
+        "interval": [
+          -0.003499655807228839,
+          0.04039493416490425
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": -0.8993055555555557,
+        "interval": [
+          -1.3489583333333333,
+          -0.4305555555555555
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "ood": {
+      "iou": {
+        "mean": 0.01993387436006721,
+        "interval": [
+          0.0023860025702424317,
+          0.03668320307674623
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": -1.2708333333333333,
+        "interval": [
+          -1.704947916666667,
+          -0.826388888888889
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    }
+  },
+  "legacy-reward": {
+    "mild": {
+      "iou": {
+        "mean": -0.010384910931408494,
+        "interval": [
+          -0.04434585803031351,
+          0.022192105569010703
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": -0.05381944444444444,
+        "interval": [
+          -0.487890625,
+          0.39257812499999883
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "stress": {
+      "iou": {
+        "mean": -0.008239444762847822,
+        "interval": [
+          -0.030515219838633357,
+          0.014450959007348167
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": -0.548611111111111,
+        "interval": [
+          -1.0139322916666669,
+          -0.09019097222222265
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "ood": {
+      "iou": {
+        "mean": -0.0013504032822064908,
+        "interval": [
+          -0.019745242277203475,
+          0.017203988201388284
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": -0.8385416666666666,
+        "interval": [
+          -1.2638888888888888,
+          -0.425173611111112
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    }
+  },
+  "model": {
+    "mild": {
+      "iou": {
+        "mean": 0.013437914891596731,
+        "interval": [
+          -0.0001978855341484672,
+          0.029190527547544344
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": -0.08333333333333331,
+        "interval": [
+          -0.2604166666666667,
+          0.08333333333333329
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "stress": {
+      "iou": {
+        "mean": 0.01178173491892727,
+        "interval": [
+          0.0032524162983182236,
+          0.020656155396382537
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": 0.06597222222222221,
+        "interval": [
+          -0.1302083333333333,
+          0.2569444444444444
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    },
+    "ood": {
+      "iou": {
+        "mean": 0.0075448936414934,
+        "interval": [
+          0.0007079571444723163,
+          0.014618319061895922
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "passed": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      },
+      "defects": {
+        "mean": 0.13541666666666666,
+        "interval": [
+          -0.012196180555555566,
+          0.29340277777777773
+        ],
+        "designs": 8,
+        "resamples": 2000,
+        "seed": 90101
+      }
+    }
+  }
+}
