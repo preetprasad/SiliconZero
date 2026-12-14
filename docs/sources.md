@@ -72,3 +72,9 @@ These public sources informed original adapter code; no downloaded LithoBench da
 - imec, [Imec pushes the limits of EUV lithography single exposure for future logic and memory applications](https://www.imec-int.com/en/imec-magazine/imec-magazine-march-2018/imec-pushes-the-limits-of-euv-lithography-single-exposure-for-future-logic-and-memory-applications), March 2018. Background on stochastic failures and roughness; does not calibrate our proxy.
 - [Unraveling the relative impact of material and optical stochastic effects on EUV LWR](https://www.nature.com/articles/s41598-025-29021-2), Scientific Reports (2025). Distinguishes material and optical effects; motivates separate threshold and shot-noise streams. No parameter fit or reproduction claimed.
 - NIST/SEMATECH e-Handbook, [Confidence intervals for proportions](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm). Wilson score interval formula and motivation. No experimental validation of the simulator implied.
+
+## MVP 0.7 — RL algorithm references (canonical literature)
+
+- Mnih et al. (2015), Human-level control through deep reinforcement learning. https://doi.org/10.1038/nature14236 — replay, target network and DQN.
+- Schulman et al. (2017), Proximal Policy Optimization Algorithms. https://arxiv.org/abs/1707.06347 — clipped categorical policy objective. This release uses two-step Monte Carlo advantages, not GAE.
+- Haarnoja et al. (2018), Soft Actor-Critic. https://arxiv.org/abs/1801.01290 — deferred continuous-action method; no implementation claim.

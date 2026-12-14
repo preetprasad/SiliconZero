@@ -1,0 +1,184 @@
+{
+  "initial-fixed": {
+    "mild": {
+      "mean_iou": 0.7362492135904001,
+      "lower_cvar_iou": 0.7176667834717405,
+      "mean_reward": 0.7210929635904001,
+      "mean_defects": 0.5052083333333334,
+      "accepted": 0,
+      "trials": 192,
+      "seed_mean_iou_range": [
+        0.7362492135904001,
+        0.7362492135904001
+      ]
+    },
+    "stress": {
+      "mean_iou": 0.7118546458809165,
+      "lower_cvar_iou": 0.6714427430442018,
+      "mean_reward": 0.6232608958809165,
+      "mean_defects": 3.125,
+      "accepted": 0,
+      "trials": 192,
+      "seed_mean_iou_range": [
+        0.7118546458809165,
+        0.7118546458809165
+      ]
+    }
+  },
+  "adam-fixed": {
+    "mild": {
+      "mean_iou": 0.8636058586496418,
+      "lower_cvar_iou": 0.8337777926064802,
+      "mean_reward": 0.8214183586496417,
+      "mean_defects": 1.4583333333333333,
+      "accepted": 3,
+      "trials": 192,
+      "seed_mean_iou_range": [
+        0.8636058586496418,
+        0.8636058586496418
+      ]
+    },
+    "stress": {
+      "mean_iou": 0.7899933023945761,
+      "lower_cvar_iou": 0.7192056289434363,
+      "mean_reward": 0.6549933023945762,
+      "mean_defects": 7.276041666666666,
+      "accepted": 0,
+      "trials": 192,
+      "seed_mean_iou_range": [
+        0.7899933023945761,
+        0.7899933023945761
+      ]
+    }
+  },
+  "validation-fixed": {
+    "mild": {
+      "mean_iou": 0.8166119964837405,
+      "lower_cvar_iou": 0.7673036919694002,
+      "mean_reward": 0.8123932464837406,
+      "mean_defects": 0.140625,
+      "accepted": 0,
+      "trials": 192,
+      "seed_mean_iou_range": [
+        0.8166119964837405,
+        0.8166119964837405
+      ]
+    },
+    "stress": {
+      "mean_iou": 0.7597807587554244,
+      "lower_cvar_iou": 0.6509881686532445,
+      "mean_reward": 0.7471245087554245,
+      "mean_defects": 0.421875,
+      "accepted": 0,
+      "trials": 192,
+      "seed_mean_iou_range": [
+        0.7597807587554244,
+        0.7597807587554244
+      ]
+    }
+  },
+  "feedback": {
+    "mild": {
+      "mean_iou": 0.8631841050160319,
+      "lower_cvar_iou": 0.8295602562703818,
+      "mean_reward": 0.8211528550160319,
+      "mean_defects": 1.4531249999999998,
+      "accepted": 3,
+      "trials": 192,
+      "seed_mean_iou_range": [
+        0.8631841050160319,
+        0.8631841050160319
+      ]
+    },
+    "stress": {
+      "mean_iou": 0.7862379410110951,
+      "lower_cvar_iou": 0.7164720044683369,
+      "mean_reward": 0.6715504410110951,
+      "mean_defects": 5.885416666666666,
+      "accepted": 0,
+      "trials": 192,
+      "seed_mean_iou_range": [
+        0.7862379410110951,
+        0.7862379410110951
+      ]
+    }
+  },
+  "tabular": {
+    "mild": {
+      "mean_iou": 0.8193725801605541,
+      "lower_cvar_iou": 0.7658063552205148,
+      "mean_reward": 0.8022892468272208,
+      "mean_defects": 0.5694444444444445,
+      "accepted": 0,
+      "trials": 576,
+      "seed_mean_iou_range": [
+        0.7759984525871773,
+        0.851117426429141
+      ]
+    },
+    "stress": {
+      "mean_iou": 0.7487703110765062,
+      "lower_cvar_iou": 0.6077347466404311,
+      "mean_reward": 0.702207811076506,
+      "mean_defects": 2.329861111111111,
+      "accepted": 0,
+      "trials": 576,
+      "seed_mean_iou_range": [
+        0.7253834637178788,
+        0.7718917169940652
+      ]
+    }
+  },
+  "dqn": {
+    "mild": {
+      "mean_iou": 0.8364814188499526,
+      "lower_cvar_iou": 0.8086970926845923,
+      "mean_reward": 0.8204918355166194,
+      "mean_defects": 0.5503472222222222,
+      "accepted": 3,
+      "trials": 576,
+      "seed_mean_iou_range": [
+        0.8201520456638473,
+        0.851117426429141
+      ]
+    },
+    "stress": {
+      "mean_iou": 0.7794778825225803,
+      "lower_cvar_iou": 0.7175669552469183,
+      "mean_reward": 0.7110403825225804,
+      "mean_defects": 3.194444444444444,
+      "accepted": 0,
+      "trials": 576,
+      "seed_mean_iou_range": [
+        0.7763348930920587,
+        0.7826189501607023
+      ]
+    }
+  },
+  "ppo": {
+    "mild": {
+      "mean_iou": 0.815721623419947,
+      "lower_cvar_iou": 0.7750605135251235,
+      "mean_reward": 0.811815373419947,
+      "mean_defects": 0.13020833333333334,
+      "accepted": 0,
+      "trials": 576,
+      "seed_mean_iou_range": [
+        0.8139408772923599,
+        0.8166119964837405
+      ]
+    },
+    "stress": {
+      "mean_iou": 0.7624303690168491,
+      "lower_cvar_iou": 0.6734294492896987,
+      "mean_reward": 0.7427949523501826,
+      "mean_defects": 0.65625,
+      "accepted": 0,
+      "trials": 576,
+      "seed_mean_iou_range": [
+        0.7597807587554244,
+        0.7677295895396986
+      ]
+    }
+  }
+}

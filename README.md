@@ -1,3 +1,39 @@
+# SiliconZero — MVP 0.7 (0.7.0)
+
+Stochastic two-stage reinforcement learning: native PyTorch DQN and categorical PPO, tabular Q-learning, public observation contract, seeded curriculum, replay and inference checkpoints. Uncalibrated synthetic manufacturing research, not industrial validation.
+
+## Run MVP 0.7
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[test,learning,gym,interoperability]'
+python -m pytest -q -rs
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m siliconzero.learning_demo
+```
+
+The benchmark trains each of three methods for 800 episodes on each of three seeds; evaluates four held-out synthetic test tiles under mild and stress noise, 48 trials per tile and regime. All runs are reported. For a smoke run use `--episodes 40 --trials 4` (overwrites default result files; retain the supplied results first). External integration tests still require the actual dependencies and OpenILT assets. The new native environment is not a Gymnasium subclass; legacy Gymnasium remains available separately.
+
+```python
+from siliconzero.core import synthetic_scenario
+from siliconzero.learning import ManufacturingEnv, load_policy
+from siliconzero.stochastic_demo import MILD
+
+target = synthetic_scenario(42).target
+env = ManufacturingEnv(target, target)
+policy, metadata = load_policy('results/mvp07/dqn-71.pt')
+obs = env.reset(42, MILD)
+while obs.stage != 2:
+    obs, reward, done, info = env.step(policy(obs))
+print(info)
+```
+
+This example uses a different target/mask than the benchmark; no performance guarantee. Checkpoints are CPU inference-only state dictionaries, loaded with `weights_only=True`; they do not include optimizer/replay/RNG state for exact resumption. Only load trusted files. SAC is deferred because the current fabrication contract has discrete dose and etch actions. See [MVP 0.7 report](docs/mvp-0.7-report.md) for methodology and limitations.
+
+---
+
+## Inherited MVP 0.6 documentation
+
 # SiliconZero — MVP 0.6 (0.6.0)
 
 Cumulative semiconductor simulation research platform. This release adds a seeded stochastic optical/exposure backend, noisy metrology, raster straight-edge roughness, paired Monte Carlo trials and uncertainty/tail-risk evaluation. All models are uncalibrated proxies; no actual wafer yield, LithoBench samples or OpenILT execution results are claimed.
