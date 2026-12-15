@@ -282,3 +282,17 @@ the results tree to preserve the distributed evidence. The CLI frontend now appe
 The older `siliconzero.frontend.build` function still generates the original 1.0 dashboard.
 See [report](docs/mvp-1.1-report.md) for the experimental design, positive and negative results,
 limitations and workload accounting. No new RL training or external physical validation.
+
+## MVP 1.2 — topology-sensitive inverse lithography
+
+New opt-in APIs in `siliconzero.topology_inverse`: `scaled_noise`, `PhysicalTrial`, `connectivity_loss`, `TopologyInverse`, `cd_probes`, `cd_report`, `fit`. Existing deterministic, stochastic, continuous and learning APIs remain unchanged. The new 10 nm simulator uses area-scaled effective photon counts and a fixed physical Manhattan etch radius. The topology objective is a local differentiable surrogate, and CD probes are illustrative raster-width measurements. The full benchmark used 12 fresh design groups and found no accepted candidate; no new RL was trained.
+
+```bash
+python -m siliconzero.cli topology --groups 12 --trials 8 --steps 8 --polish 6 --diagnostic-trials 2
+python -m siliconzero.cli audit-topology
+python -m siliconzero.cli frontend
+python -m siliconzero.cli registry
+python -m siliconzero.cli verify
+```
+
+See `docs/mvp-1.2-report.md` and `results/mvp12/summary.json`. Reruns overwrite default outputs; retain the supplied evidence. The offline dashboard includes recorded 128×128 masks and prints and a photon statistics table.

@@ -16,6 +16,8 @@ def main(argv=None):
     f=sub.add_parser('frontend'); f.add_argument('--output',type=Path,default=Path('frontend/index.html'))
     q=sub.add_parser('recovery'); q.add_argument('--layouts',type=int,default=4); q.add_argument('--trials',type=int,default=12); q.add_argument('--steps',type=int,default=16); q.add_argument('--polish',type=int,default=18); q.add_argument('--power',type=int,default=4); q.add_argument('--diagnostic-trials',type=int,default=4)
     sub.add_parser('audit-recovery')
+    t=sub.add_parser('topology'); t.add_argument('--groups',type=int,default=12); t.add_argument('--trials',type=int,default=8); t.add_argument('--steps',type=int,default=8); t.add_argument('--polish',type=int,default=6); t.add_argument('--diagnostic-trials',type=int,default=2)
+    sub.add_parser('audit-topology')
     a=p.parse_args(argv); r=a.results; status=0
     if a.cmd=='doctor': result=diagnostics()
     elif a.cmd=='registry':
@@ -36,8 +38,14 @@ def main(argv=None):
     elif a.cmd=='audit-recovery':
         from .recovery_demo import audit_recovery
         result=audit_recovery(json.loads((r/'mvp11/recovery.json').read_text()),json.loads((r/'mvp11/candidates.json').read_text())); status=int(not result['verified'])
+    elif a.cmd=='topology':
+        from .topology_demo import run
+        result=run(r,a.groups,a.trials,a.steps,a.polish,a.diagnostic_trials)['summary']
+    elif a.cmd=='audit-topology':
+        from .topology_demo import audit
+        result=audit(json.loads((r/'mvp12/topology.json').read_text()),json.loads((r/'mvp12/candidates.json').read_text())); status=int(not result['verified'])
     elif a.cmd=='frontend':
-        from .recovery_frontend import build
+        from .topology_frontend import build
         build(r,a.output); result=dict(path=str(a.output))
     print(json.dumps(result,indent=2,allow_nan=False)); return status
 

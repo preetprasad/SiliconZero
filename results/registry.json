@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "1.1.0",
+  "release": "1.2.0",
   "records": [
     {
       "id": "mvp01",
@@ -1170,6 +1170,102 @@
           "path": "mvp11/tests.txt",
           "bytes": 909,
           "sha256": "6b0ac6fdea65b3d6da0a073e6d2ec4200e5fd24a659e43cbff88e9dda06c97e0"
+        }
+      ]
+    },
+    {
+      "id": "mvp12",
+      "source": "local synthetic/analytical research; no external physical validation",
+      "files": [
+        {
+          "path": "mvp12/audit.json",
+          "bytes": 84,
+          "sha256": "fcdd524a5c2da299ef3dbcc246736ee5dbe33a0e32d8933c87f98fb6ef8da4c2"
+        },
+        {
+          "path": "mvp12/baseline-tests.txt",
+          "bytes": 909,
+          "sha256": "5bd422aa658c127e622b7083fc8b13a840d21d164316bf4970f8b160cbe17d85"
+        },
+        {
+          "path": "mvp12/candidates.json",
+          "bytes": 1453270,
+          "sha256": "b84883fdd21ce5deb6643634c87610ed60ef4b81a67e547324aeed437ee38d63"
+        },
+        {
+          "path": "mvp12/dependency-attempt.txt",
+          "bytes": 1623,
+          "sha256": "d3d798c1fc5c97cfd1b0545070b56e52d1a558c82c0f104dbdf2686a3babe180"
+        },
+        {
+          "path": "mvp12/environment.json",
+          "bytes": 119,
+          "sha256": "2b3b78fed1c6a9ca9a34dbbf2196bd9ad8a50cf18a756357ceea52988cd4cb5c"
+        },
+        {
+          "path": "mvp12/frontend-desktop.png",
+          "bytes": 86647,
+          "sha256": "8e34563b52b9716fd0ceef1d2665142cbc7e10bf9feb8bc433a63ad6c82be435"
+        },
+        {
+          "path": "mvp12/frontend-mobile.png",
+          "bytes": 46725,
+          "sha256": "5c0080ba7a2744f2195dbbaf0cd0638aa61b3f714f928d23972e868cbeef9c74"
+        },
+        {
+          "path": "mvp12/frontend-test.json",
+          "bytes": 483,
+          "sha256": "1a0bfb64a904d3e81c952f9c652904d1a72a8898c71df1128ff59a685799ddc9"
+        },
+        {
+          "path": "mvp12/gallery.json",
+          "bytes": 14305013,
+          "sha256": "900f2a8fa224625b5c256d407b4f758dde4b9e8a7d3bc229ce7d200efc5420c1"
+        },
+        {
+          "path": "mvp12/legacy-replay.json",
+          "bytes": 200,
+          "sha256": "9a44b6c9a7a41ba06c00099ac2615176404c1059a63d2fbba6ca5245bdbe88bc"
+        },
+        {
+          "path": "mvp12/manifest.json",
+          "bytes": 3198,
+          "sha256": "8b5846fd8c78ebac88209751b7fd7dfdbdeac5099f57495247558eaa477fc9db"
+        },
+        {
+          "path": "mvp12/masks.npz",
+          "bytes": 23634,
+          "sha256": "0fb01ddfbb61f43c3322a06b0a97aa80ae8e99acd08524e5ca1e24177bf986bb"
+        },
+        {
+          "path": "mvp12/new-tests.txt",
+          "bytes": 99,
+          "sha256": "298bc2d4e2b9bdf2e33bb0400dd1935aa878935792bcd94996d050ef7bba597f"
+        },
+        {
+          "path": "mvp12/regression.json",
+          "bytes": 435,
+          "sha256": "01b2861d858f2745080b4403d30474dfd0f6445d9ed8e8977c9e205ee2db4e26"
+        },
+        {
+          "path": "mvp12/run.txt",
+          "bytes": 276,
+          "sha256": "abebddf6ca5b92880b3c3013fc9274705e1329a4b99f69da690d7d9bcf4912c3"
+        },
+        {
+          "path": "mvp12/summary.json",
+          "bytes": 31258,
+          "sha256": "093c23b4eb8927474f2befc064bd6b42ea704d61f4c54be357e6d993c7a41b80"
+        },
+        {
+          "path": "mvp12/tests.txt",
+          "bytes": 910,
+          "sha256": "3adc6ff0ce2737982c6ebc35d02c8a7aa0e675536611fab39ff3ef949a825a43"
+        },
+        {
+          "path": "mvp12/topology.json",
+          "bytes": 628192,
+          "sha256": "ec0665ecc03fd298d341763544ec0bbf7e51ea30b97b8a0d8c9cef86efab2025"
         }
       ]
     }

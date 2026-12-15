@@ -1,0 +1,17 @@
+{
+  "inherited": 311,
+  "byte_identical": 306,
+  "changed": [
+    "README.md",
+    "frontend/index.html",
+    "pyproject.toml",
+    "siliconzero/__init__.py",
+    "siliconzero/cli.py"
+  ],
+  "missing": [],
+  "legacy_replay": {
+    "identical": true,
+    "expected_sha256": "e65772e81f83f3d36cf47aa2c91629408a8bcfdc2a75be547e837fb959d320b1",
+    "actual_sha256": "e65772e81f83f3d36cf47aa2c91629408a8bcfdc2a75be547e837fb959d320b1"
+  }
+}

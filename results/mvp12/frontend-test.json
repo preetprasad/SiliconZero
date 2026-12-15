@@ -1,0 +1,14 @@
+{
+  "canvas_count": 12,
+  "legacy_samples": 16,
+  "recovery_samples": 4,
+  "topology_samples": 12,
+  "initial_metrics": "Recorded trial: IoU 76.32% \u00b7 defects 32 \u00b7 CD compliance 73.97% \u00b7 STRICT FAIL",
+  "updated_metrics": "Recorded trial: IoU 41.95% \u00b7 defects 10 \u00b7 CD compliance 11.00% \u00b7 STRICT FAIL",
+  "diagnostic_rows": 4,
+  "photon_rows": 3,
+  "mobile_no_horizontal_overflow": true,
+  "page_errors": [],
+  "external_requests": [],
+  "passed": true
+}
