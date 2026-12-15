@@ -1,4 +1,4 @@
-# SiliconZero 1.0.0 — Computational Lithography Research Platform
+# SiliconZero 1.4.0 — Computational Lithography Research Platform
 
 First locally verified research release candidate. **Synthetic, uncalibrated scientific software, not a physical chip manufacturer.** Cumulative MVP 0.0.1–0.9 implementations and archived evidence are retained. No remote repository or portfolio deployment is included.
 
@@ -300,3 +300,7 @@ See `docs/mvp-1.2-report.md` and `results/mvp12/summary.json`. Reruns overwrite 
 ## MVP 1.3 — spatially coupled resist
 
 Opt-in `siliconzero.resist.Bake`, `CoupledTrial`, `ResistInverse` and balanced mask fitting add diffusion/loss and nonlinear deprotection. See [report](docs/mvp-1.3-report.md). `python -m siliconzero.cli resist` runs the benchmark; `audit-resist` verifies recorded summaries; `frontend` rebuilds the cumulative offline dashboard. The model remains uncalibrated; reduced resolution sensitivity is not proven physical convergence. No strict manufacturing acceptance was observed and no new RL was trained.
+
+## MVP 1.4: nonlinear reaction–diffusion
+
+See [MVP 1.4 report](docs/mvp-1.4-report.md). Opt-in `siliconzero.reaction` provides isothermal Arrhenius kinetics, periodic diffusion, exact acid–quencher neutralization and coupled photon-count aggregation. Run `siliconzero reaction --groups 6 --trials 4 --rounds 2`, `siliconzero audit-reaction`, `siliconzero frontend`, `siliconzero registry`, `siliconzero verify`. Use a separate project copy to avoid overwriting archived evidence. The offline frontend includes actual recorded process-window and convergence results. No physical calibration or reliable stress acceptance; no further RL training.
