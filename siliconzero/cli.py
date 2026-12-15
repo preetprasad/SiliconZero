@@ -18,6 +18,8 @@ def main(argv=None):
     sub.add_parser('audit-recovery')
     t=sub.add_parser('topology'); t.add_argument('--groups',type=int,default=12); t.add_argument('--trials',type=int,default=8); t.add_argument('--steps',type=int,default=8); t.add_argument('--polish',type=int,default=6); t.add_argument('--diagnostic-trials',type=int,default=2)
     sub.add_parser('audit-topology')
+    c=sub.add_parser('resist'); c.add_argument('--groups',type=int,default=6); c.add_argument('--trials',type=int,default=4); c.add_argument('--steps',type=int,default=6); c.add_argument('--polish',type=int,default=3)
+    sub.add_parser('audit-resist')
     a=p.parse_args(argv); r=a.results; status=0
     if a.cmd=='doctor': result=diagnostics()
     elif a.cmd=='registry':
@@ -44,8 +46,14 @@ def main(argv=None):
     elif a.cmd=='audit-topology':
         from .topology_demo import audit
         result=audit(json.loads((r/'mvp12/topology.json').read_text()),json.loads((r/'mvp12/candidates.json').read_text())); status=int(not result['verified'])
+    elif a.cmd=='resist':
+        from .resist_demo import run
+        result=run(r,a.groups,a.trials,a.steps,a.polish)['summary']
+    elif a.cmd=='audit-resist':
+        from .resist_demo import audit
+        result=audit(json.loads((r/'mvp13/resist.json').read_text()),json.loads((r/'mvp13/candidates.json').read_text())); status=int(not result['verified'])
     elif a.cmd=='frontend':
-        from .topology_frontend import build
+        from .resist_frontend import build
         build(r,a.output); result=dict(path=str(a.output))
     print(json.dumps(result,indent=2,allow_nan=False)); return status
 

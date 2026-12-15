@@ -296,3 +296,7 @@ python -m siliconzero.cli verify
 ```
 
 See `docs/mvp-1.2-report.md` and `results/mvp12/summary.json`. Reruns overwrite default outputs; retain the supplied evidence. The offline dashboard includes recorded 128×128 masks and prints and a photon statistics table.
+
+## MVP 1.3 — spatially coupled resist
+
+Opt-in `siliconzero.resist.Bake`, `CoupledTrial`, `ResistInverse` and balanced mask fitting add diffusion/loss and nonlinear deprotection. See [report](docs/mvp-1.3-report.md). `python -m siliconzero.cli resist` runs the benchmark; `audit-resist` verifies recorded summaries; `frontend` rebuilds the cumulative offline dashboard. The model remains uncalibrated; reduced resolution sensitivity is not proven physical convergence. No strict manufacturing acceptance was observed and no new RL was trained.
