@@ -259,3 +259,26 @@ The default deterministic design split uses seed 42. The local scalar inverse so
 The built-in demo uses 20 generated tiles grouped into 10 designs, 4 test tiles, 24 optimisation runs and 4 no-optimisation baseline runs. Each optimisation uses 40 forward-equivalent units. Local EPE is a symmetric nearest raster-edge-midpoint estimate, not the native OpenILT sparse normal-probe violation count. PVB supports both named two-corner disagreement and the all-corner variation envelope.
 
 See `docs/mvp-0.5-report.md`, `results/mvp05/benchmark.json`, `benchmark.npz`, `manifest.json`, `split.json`, `tests.txt` and `dependency-attempt.txt`. Earlier API documentation and experiments remain in archived READMEs and release directories. All previous commands remain available.
+
+## MVP 1.1 — Stochastic inverse lithography and feasibility recovery
+
+The existing 1.0 API and commands are preserved. The new `siliconzero.stochastic_inverse`
+module optimises the conditional expected binary pixel mismatch under a fixed ensemble of
+noise fields, with Poisson photon probabilities and an exact discrete optical/shift adjoint.
+The quiet case uses a sigmoid surrogate. Alternating bounded coordinate search and binary
+mask refinement are optional; etching is selected separately on fit-time disturbances.
+
+```bash
+siliconzero recovery --layouts 4 --trials 12 --steps 16 --polish 18 --power 4 --diagnostic-trials 4
+siliconzero audit-recovery
+siliconzero frontend
+siliconzero registry
+siliconzero verify
+```
+
+The `recovery` command writes results/mvp11 (overwrites existing run files); use a copy of
+the results tree to preserve the distributed evidence. The CLI frontend now appends the
+1.1 comparison to the original laboratory. The new module does not require PyTorch.
+The older `siliconzero.frontend.build` function still generates the original 1.0 dashboard.
+See [report](docs/mvp-1.1-report.md) for the experimental design, positive and negative results,
+limitations and workload accounting. No new RL training or external physical validation.

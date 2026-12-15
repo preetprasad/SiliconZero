@@ -1,0 +1,15 @@
+{
+  "canvas_count": 9,
+  "legacy_samples": 16,
+  "recovery_samples": 4,
+  "initial_metrics": "Recorded trial: IoU 75.91% \u00b7 defects 11 \u00b7 FAIL",
+  "updated_metrics": "Recorded trial: IoU 50.50% \u00b7 defects 17 \u00b7 FAIL",
+  "diagnostic_rows": 4,
+  "convergence_rows": 3,
+  "legacy_recipe_cells": 15,
+  "mobile_no_horizontal_overflow": true,
+  "page_errors": [],
+  "network_requests": [],
+  "method": "Chromium set_content",
+  "passed": true
+}

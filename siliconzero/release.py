@@ -3,6 +3,7 @@ from pathlib import Path
 from importlib.util import find_spec
 import hashlib,json,platform,subprocess,sys,tempfile
 import numpy as np
+from . import __version__
 from .continuous import Trial,Setpoints
 from .stochastic import NoiseConfig
 from .contracts import ProcessConfig
@@ -42,7 +43,7 @@ def registry(root):
                 files.append(dict(path=rel,bytes=p.stat().st_size,sha256=sha(p)))
         records.append(dict(id=folder.name,source='local synthetic/analytical research; no external physical validation',files=files))
     # Initial pre-directory artifacts remain in archive and are covered by archive integrity.
-    return dict(schema=REGISTRY_VERSION,release='1.0.0',records=records)
+    return dict(schema=REGISTRY_VERSION,release=__version__,records=records)
 
 
 def verify_registry(root,reg):

@@ -14,6 +14,8 @@ def main(argv=None):
     b=sub.add_parser('benchmark'); b.add_argument('--trials',type=int,default=3); b.add_argument('--power',type=int,default=4)
     s=sub.add_parser('simulate'); s.add_argument('sample'); s.add_argument('--dose',type=float,default=1.6); s.add_argument('--focus',type=float,default=0); s.add_argument('--x',type=float,default=0); s.add_argument('--y',type=float,default=0); s.add_argument('--etch',type=int,choices=(0,1,2),default=1); s.add_argument('--seed',type=int,default=42); s.add_argument('--noise',choices=('quiet','mild','stress'),default='quiet'); s.add_argument('--arrays',type=Path)
     f=sub.add_parser('frontend'); f.add_argument('--output',type=Path,default=Path('frontend/index.html'))
+    q=sub.add_parser('recovery'); q.add_argument('--layouts',type=int,default=4); q.add_argument('--trials',type=int,default=12); q.add_argument('--steps',type=int,default=16); q.add_argument('--polish',type=int,default=18); q.add_argument('--power',type=int,default=4); q.add_argument('--diagnostic-trials',type=int,default=4)
+    sub.add_parser('audit-recovery')
     a=p.parse_args(argv); r=a.results; status=0
     if a.cmd=='doctor': result=diagnostics()
     elif a.cmd=='registry':
@@ -28,8 +30,14 @@ def main(argv=None):
     elif a.cmd=='benchmark':
         from .release_demo import run
         result=run(r,a.trials,a.power)['summary']
+    elif a.cmd=='recovery':
+        from .recovery_demo import run
+        result=run(r,a.layouts,a.trials,a.steps,a.polish,a.power,a.diagnostic_trials)['summary']
+    elif a.cmd=='audit-recovery':
+        from .recovery_demo import audit_recovery
+        result=audit_recovery(json.loads((r/'mvp11/recovery.json').read_text()),json.loads((r/'mvp11/candidates.json').read_text())); status=int(not result['verified'])
     elif a.cmd=='frontend':
-        from .frontend import build
+        from .recovery_frontend import build
         build(r,a.output); result=dict(path=str(a.output))
     print(json.dumps(result,indent=2,allow_nan=False)); return status
 
