@@ -1,0 +1,25 @@
+name: Tag MVP releases
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Create missing vX.Y tags for "MVP X.Y:" commits
+        run: |
+          git log --format='%H %s' | while read -r sha subject; do
+            if [[ "$subject" =~ ^MVP\ ([0-9]+\.[0-9]+): ]]; then
+              tag="v${BASH_REMATCH[1]}"
+              if ! git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
+                git tag "$tag" "$sha"
+                git push origin "$tag"
+              fi
+            fi
+          done
