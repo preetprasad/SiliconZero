@@ -85,3 +85,7 @@ These public sources informed original adapter code; no downloaded LithoBench da
 - Achiam et al. (2017), Constrained Policy Optimization, https://proceedings.mlr.press/v70/achiam17a.html — CMDP motivation. Our implementation uses projected primal-dual PPO, NOT the CPO algorithm or its guarantees.
 - Schulman et al. (2017), https://arxiv.org/abs/1707.06347 — inherited clipped policy objective.
 The sensor, distribution ranges, constraints and training hyperparameters are illustrative engineering choices, not experimentally calibrated settings.
+
+## MVP 1.0 control context
+- UCSB Nanofab: https://wiki.nanofab.ucsb.edu/wiki/Lithography_Calibration_-_Analyzing_a_Focus-Exposure_Matrix (focus/exposure process-window methodology).
+- SEMI: https://www.semi.org/en/changes-and-challenges-abound-multi-patterning-lithography (scanner focus/overlay corrections). These sources support control categories, not the illustrative numerical bounds or any physical calibration.

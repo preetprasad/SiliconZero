@@ -1,0 +1,11 @@
+{
+  "canvas_count": 15,
+  "samples": 6,
+  "initial_metrics": "IoU 77.11% \u00b7 defects 33 \u00b7 CD 73.68%",
+  "updated_metrics": "IoU 52.24% \u00b7 defects 1 \u00b7 CD 33.00%",
+  "resolution_rows": 6,
+  "mobile_no_horizontal_overflow": true,
+  "page_errors": [],
+  "external_requests": [],
+  "passed": true
+}

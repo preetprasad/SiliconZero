@@ -1,0 +1,18 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/siliconzero_research-1.0.0-py3-none-any.whl
+Installing collected packages: siliconzero-research
+Successfully installed siliconzero-research-1.0.0
+1.0.0
+{
+  "control": {
+    "dose": 1.23,
+    "focus_nm": 50.0,
+    "x_nm": 5.0,
+    "y_nm": 0.0
+  },
+  "etch": 1,
+  "iou": 0.5740181268882175,
+  "defects": 3,
+  "passed": false,
+  "mismatch_pixels": 282
+}

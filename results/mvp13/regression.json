@@ -1,0 +1,12 @@
+{
+  "inherited": 335,
+  "identical": 330,
+  "changed": [
+    "README.md",
+    "frontend/index.html",
+    "pyproject.toml",
+    "siliconzero/__init__.py",
+    "siliconzero/cli.py"
+  ],
+  "removed": []
+}
