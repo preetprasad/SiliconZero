@@ -316,7 +316,7 @@ siliconzero replay-legacy    # rerun the original benchmark and compare hashes
 siliconzero simulate sz09_d000_t0 --dose 1.23 --focus 50 --x 5 --noise mild
 ```
 
-The extras are optional; tests that need a missing extra are skipped. To use the viewer, open `frontend/index.html` in a browser. It loaded in Chromium with no page errors.
+Install the `learning` extra (PyTorch) to run the full suite: from release 1.2 on, `tests/test_topology_inverse.py` fails to import without it, so the suite errors instead of skipping. To use the viewer, open `frontend/index.html` in a browser. It loaded in Chromium with no page errors.
 
 The following also ran successfully, but each **overwrites files under `results/`**, so copy that folder first or expect a dirty working tree:
 
@@ -364,7 +364,7 @@ Checked for this document, on Linux with Python 3.13.18:
 
 - When each series was merged, the tree on `main` matched that series' last archive file for file, apart from files added in this repository (`LICENSE`, the tagging workflow, `docs/mvp-0.9-readme.md`).
 - Every release's test suite passes, with the counts in the table above.
-- The test workflow passed on GitHub Actions for the 0.9 state of `main` and the 0.x series branch.
+- The test workflow passed on GitHub Actions for the 0.9 state of `main` and the 0.x series branch. For the 1.x state it **fails**: its main job installs no PyTorch and stops at the import error described in section 8. The separate PyTorch job passes.
 - The commands in section 8 run and exit successfully.
 - `python -m siliconzero.experiment --episodes 2000` reproduces the shipped `results/smoke.json` byte for byte.
 - `python -m siliconzero.science_audit` reports the 0.9 aggregates and policy audit as recomputed exactly from the archived records.
