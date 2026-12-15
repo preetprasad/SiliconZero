@@ -20,6 +20,10 @@ def main(argv=None):
     sub.add_parser('audit-topology')
     c=sub.add_parser('resist'); c.add_argument('--groups',type=int,default=6); c.add_argument('--trials',type=int,default=4); c.add_argument('--steps',type=int,default=6); c.add_argument('--polish',type=int,default=3)
     sub.add_parser('audit-resist')
+    k=sub.add_parser('reaction'); k.add_argument('--groups',type=int,default=6); k.add_argument('--trials',type=int,default=4); k.add_argument('--rounds',type=int,default=2)
+    sub.add_parser('audit-reaction')
+    n=sub.add_parser('chemical'); n.add_argument('--groups',type=int,default=8); n.add_argument('--trials',type=int,default=4); n.add_argument('--rounds',type=int,default=4)
+    sub.add_parser('audit-chemical')
     a=p.parse_args(argv); r=a.results; status=0
     if a.cmd=='doctor': result=diagnostics()
     elif a.cmd=='registry':
@@ -52,8 +56,20 @@ def main(argv=None):
     elif a.cmd=='audit-resist':
         from .resist_demo import audit
         result=audit(json.loads((r/'mvp13/resist.json').read_text()),json.loads((r/'mvp13/candidates.json').read_text())); status=int(not result['verified'])
+    elif a.cmd=='reaction':
+        from .reaction_demo import run
+        result=run(r,a.groups,a.trials,a.rounds)['summary']
+    elif a.cmd=='audit-reaction':
+        from .reaction_demo import audit
+        result=audit(json.loads((r/'mvp14/reaction.json').read_text()),json.loads((r/'mvp14/candidates.json').read_text())); status=int(not result['verified'])
+    elif a.cmd=='chemical':
+        from .chemical_demo import run
+        result=run(r,a.groups,a.trials,a.rounds)['summary']
+    elif a.cmd=='audit-chemical':
+        from .chemical_demo import audit
+        result=audit(json.loads((r/'mvp15/chemical.json').read_text()),json.loads((r/'mvp15/candidates.json').read_text())); status=int(not result['verified'])
     elif a.cmd=='frontend':
-        from .resist_frontend import build
+        from .chemical_frontend import build
         build(r,a.output); result=dict(path=str(a.output))
     print(json.dumps(result,indent=2,allow_nan=False)); return status
 
