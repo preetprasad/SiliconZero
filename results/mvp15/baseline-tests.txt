@@ -1,0 +1,12 @@
+........................................................................ [ 15%]
+........................................................................ [ 31%]
+.................................................s...................... [ 47%]
+........................................................................ [ 63%]
+........................................................................ [ 79%]
+........................................................................ [ 95%]
+....................                                                     [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_gds_external.py:4: could not import 'gdstk': No module named 'gdstk'
+SKIPPED [1] tests/test_gym.py:3: could not import 'gymnasium': No module named 'gymnasium'
+SKIPPED [1] tests/test_openilt_external.py:10: SILICONZERO_OPENILT_ROOT not set; requires trusted upstream checkout and kernel assets
+451 passed, 3 skipped in 13.90s

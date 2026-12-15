@@ -1,0 +1,1 @@
+{'canvas_count': 21, 'samples': 8, 'initial_metrics': 'IoU 79.51% · defects 0 · CD 85.92% · strict false', 'updated_metrics': 'IoU 79.97% · defects 0 · CD 84.06% · strict false', 'convergence_rows': 6, 'window_rows': 6, 'mobile_no_horizontal_overflow': True, 'page_errors': [], 'external_requests': [], 'passed': True}

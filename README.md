@@ -1,6 +1,6 @@
-# SiliconZero 1.4.0 — Computational Lithography Research Platform
+# SiliconZero 1.5.0 — Computational Lithography Research Platform
 
-First locally verified research release candidate. **Synthetic, uncalibrated scientific software, not a physical chip manufacturer.** Cumulative MVP 0.0.1–0.9 implementations and archived evidence are retained. No remote repository or portfolio deployment is included.
+First locally verified research release candidate. **Synthetic, uncalibrated scientific software, not a physical chip manufacturer.** Cumulative MVP 0.0.1–1.4 implementations and archived evidence are retained. No remote repository or portfolio deployment is included.
 
 ## Quick start
 
@@ -304,3 +304,8 @@ Opt-in `siliconzero.resist.Bake`, `CoupledTrial`, `ResistInverse` and balanced m
 ## MVP 1.4: nonlinear reaction–diffusion
 
 See [MVP 1.4 report](docs/mvp-1.4-report.md). Opt-in `siliconzero.reaction` provides isothermal Arrhenius kinetics, periodic diffusion, exact acid–quencher neutralization and coupled photon-count aggregation. Run `siliconzero reaction --groups 6 --trials 4 --rounds 2`, `siliconzero audit-reaction`, `siliconzero frontend`, `siliconzero registry`, `siliconzero verify`. Use a separate project copy to avoid overwriting archived evidence. The offline frontend includes actual recorded process-window and convergence results. No physical calibration or reliable stress acceptance; no further RL training.
+
+
+## MVP 1.5: nonlinear chemical adjoints and robust process windows
+
+See [MVP 1.5 report](docs/mvp-1.5-report.md). `siliconzero.chemical_adjoint` implements an opt-in ramped periodic split solver and a discrete reverse-mode VJP with respect to initial acid and quencher. `ChemicalInverse` propagates gradients through optical exposure and the mean-field resist response. `calibrate` fits positive reference-rate parameters to supplied deprotection arrays and reports local identifiability diagnostics. The bundled calibration is synthetic, not physical. Run `siliconzero chemical --groups 8 --trials 4 --rounds 4`, `siliconzero audit-chemical`, `siliconzero frontend`, `siliconzero registry`, `siliconzero verify`. Use a separate project copy. No strict manufacturing acceptance was observed; further RL is deferred.

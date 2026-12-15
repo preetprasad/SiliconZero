@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "1.4.0",
+  "release": "1.5.0",
   "records": [
     {
       "id": "mvp01",
@@ -1428,6 +1428,107 @@
           "path": "mvp14/tests.txt",
           "bytes": 990,
           "sha256": "c95eea2ab5995dfe920621b3d1cefec1d0edac13277b2d32351ae4ee5786101d"
+        }
+      ]
+    },
+    {
+      "id": "mvp15",
+      "source": "local synthetic/analytical research; no external physical validation",
+      "files": [
+        {
+          "path": "mvp15/audit.json",
+          "bytes": 60,
+          "sha256": "8ccfd86494e50535544ae171018d03cd628fd42eab8165b6c392b7de8aff36e1"
+        },
+        {
+          "path": "mvp15/baseline-tests.txt",
+          "bytes": 990,
+          "sha256": "5e44b21e8275d47a71a92c74ea83f99862b0384796759ce6aa9e6460896f27b3"
+        },
+        {
+          "path": "mvp15/calibration.json",
+          "bytes": 141370,
+          "sha256": "92d775a8c12bb79059c89d8227f38341f71f89605221c071f5d96fdf3d8106c0"
+        },
+        {
+          "path": "mvp15/candidates.json",
+          "bytes": 299474,
+          "sha256": "bb6883bc7985d6d039084b0ae0ae6119e39b30aba5168948bc9cf126f6e34dac"
+        },
+        {
+          "path": "mvp15/chemical-run.txt",
+          "bytes": 184,
+          "sha256": "18908605eea28a983f8561b33f6d2380ed0259d7c60d60eb326705db3c320c50"
+        },
+        {
+          "path": "mvp15/chemical.json",
+          "bytes": 645900,
+          "sha256": "36ab2d3f7368f84f3b1be9ec9a472ecd9e0c0feceda8764b750dc0091c8a1bc1"
+        },
+        {
+          "path": "mvp15/dependency-attempt.txt",
+          "bytes": 1051,
+          "sha256": "3dd79dc3883574c8263174a7af7f99fd45ec2f33af0e5bf49eacda2b23e5e059"
+        },
+        {
+          "path": "mvp15/diagnostic-run.txt",
+          "bytes": 595,
+          "sha256": "b9917c446fa07ec4de0b5d2cf297efd0a78ac133c06c8f8f0b265861145eef05"
+        },
+        {
+          "path": "mvp15/frontend-desktop.png",
+          "bytes": 77623,
+          "sha256": "119cc032fd096598bd447951e3c52f6b7c6b15a43bf69164e7171e9fbcc0b5ee"
+        },
+        {
+          "path": "mvp15/frontend-mobile.png",
+          "bytes": 44521,
+          "sha256": "eb34c6e3ac65a3dd16aface34bfdd6334d0978a36c717da3fe80e7ab52535afa"
+        },
+        {
+          "path": "mvp15/frontend-run.txt",
+          "bytes": 325,
+          "sha256": "e95dd3add9c656780d89eae4fe9ef1b8611c9ddb7331c68118490a2f0ec60427"
+        },
+        {
+          "path": "mvp15/frontend-test.json",
+          "bytes": 371,
+          "sha256": "69b5b33a45360b60f31e3e4186b18af2540b0a2b9cba34aabd6fe67b1e99fc7e"
+        },
+        {
+          "path": "mvp15/gallery.json",
+          "bytes": 9536724,
+          "sha256": "f6e6f1fa0a2bedca53c51aee4c390511808e53038e1122e80f1a89432340b1f1"
+        },
+        {
+          "path": "mvp15/legacy-replay-check.json",
+          "bytes": 200,
+          "sha256": "9a44b6c9a7a41ba06c00099ac2615176404c1059a63d2fbba6ca5245bdbe88bc"
+        },
+        {
+          "path": "mvp15/masks.npz",
+          "bytes": 14191,
+          "sha256": "1edb500d4d221f03aea2be4f5ff30ec730abc55881b44b72b62d78d270c7c35e"
+        },
+        {
+          "path": "mvp15/new-tests.txt",
+          "bytes": 99,
+          "sha256": "971c68bd9389c05425322d885b2e00bd1c1ab20d40b6780b7f4a09dd2d18493c"
+        },
+        {
+          "path": "mvp15/regression.json",
+          "bytes": 424,
+          "sha256": "09e38727d83c916d0ec18571bee1ad0e2c314f99efbe68e706b076fd77cbd218"
+        },
+        {
+          "path": "mvp15/summary.json",
+          "bytes": 6427,
+          "sha256": "4bfd61cc224b961118d134823e2b2063f096fbdcb12932e85bfa995ddeb02941"
+        },
+        {
+          "path": "mvp15/tests.txt",
+          "bytes": 990,
+          "sha256": "49657604e24ef34aa50a0eedd9d67b2dcd3f8c5cf99dd5fae25461459e9eeb04"
         }
       ]
     }
