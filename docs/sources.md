@@ -89,3 +89,7 @@ The sensor, distribution ranges, constraints and training hyperparameters are il
 ## MVP 1.0 control context
 - UCSB Nanofab: https://wiki.nanofab.ucsb.edu/wiki/Lithography_Calibration_-_Analyzing_a_Focus-Exposure_Matrix (focus/exposure process-window methodology).
 - SEMI: https://www.semi.org/en/changes-and-challenges-abound-multi-patterning-lithography (scanner focus/overlay corrections). These sources support control categories, not the illustrative numerical bounds or any physical calibration.
+
+### MVP 1.6 development context
+- Chris A. Mack, *Photoresist Development*, in Fundamental Principles of Optical Lithography (2007), https://onlinelibrary.wiley.com/doi/10.1002/9780470723876.ch7 — physical context for dissolution-rate kinetics. The implemented normalised Hill law and independent vertical-column model are illustrative, not a calibrated or complete Mack model.
+- A new approach to determine development model parameters by employing the isotropy of the development process (2017), https://www.sciencedirect.com/science/article/abs/pii/S0167931717300436 — parameter-identification context; no experimental data imported.

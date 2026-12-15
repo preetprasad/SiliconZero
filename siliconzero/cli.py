@@ -24,6 +24,8 @@ def main(argv=None):
     sub.add_parser('audit-reaction')
     n=sub.add_parser('chemical'); n.add_argument('--groups',type=int,default=8); n.add_argument('--trials',type=int,default=4); n.add_argument('--rounds',type=int,default=4)
     sub.add_parser('audit-chemical')
+    z=sub.add_parser('development'); z.add_argument('--groups',type=int,default=10); z.add_argument('--trials',type=int,default=4); z.add_argument('--rounds',type=int,default=3)
+    sub.add_parser('audit-development')
     a=p.parse_args(argv); r=a.results; status=0
     if a.cmd=='doctor': result=diagnostics()
     elif a.cmd=='registry':
@@ -68,8 +70,14 @@ def main(argv=None):
     elif a.cmd=='audit-chemical':
         from .chemical_demo import audit
         result=audit(json.loads((r/'mvp15/chemical.json').read_text()),json.loads((r/'mvp15/candidates.json').read_text())); status=int(not result['verified'])
+    elif a.cmd=='development':
+        from .development_demo import run
+        result=run(r,a.groups,a.trials,a.rounds)['summary']
+    elif a.cmd=='audit-development':
+        from .development_demo import audit
+        result=audit(json.loads((r/'mvp16/development.json').read_text()),json.loads((r/'mvp16/candidates.json').read_text())); status=int(not result['verified'])
     elif a.cmd=='frontend':
-        from .chemical_frontend import build
+        from .development_frontend import build
         build(r,a.output); result=dict(path=str(a.output))
     print(json.dumps(result,indent=2,allow_nan=False)); return status
 
