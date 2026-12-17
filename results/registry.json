@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "1.5.0",
+  "release": "1.6.0",
   "records": [
     {
       "id": "mvp01",
@@ -1529,6 +1529,102 @@
           "path": "mvp15/tests.txt",
           "bytes": 990,
           "sha256": "49657604e24ef34aa50a0eedd9d67b2dcd3f8c5cf99dd5fae25461459e9eeb04"
+        }
+      ]
+    },
+    {
+      "id": "mvp16",
+      "source": "local synthetic/analytical research; no external physical validation",
+      "files": [
+        {
+          "path": "mvp16/audit.json",
+          "bytes": 60,
+          "sha256": "4d2c99565693bb74fb14c7ce8f64496958e2929fd018abc3cd17df9ed81ac4a7"
+        },
+        {
+          "path": "mvp16/baseline-tests.txt",
+          "bytes": 990,
+          "sha256": "88c9a3cfb987602ce95ff7c7cd813f0ffaabb3f5e9d52a2eef62b855fe0c00ff"
+        },
+        {
+          "path": "mvp16/benchmark-run.txt",
+          "bytes": 230,
+          "sha256": "93bd1cac350d6b0245a8356188264d71f69de3021b8e39a3037287c740b32e8e"
+        },
+        {
+          "path": "mvp16/calibration.json",
+          "bytes": 3603,
+          "sha256": "9a9155d321857a104d058be93e53ca95ced04d0a6512dcb879fa425e695047be"
+        },
+        {
+          "path": "mvp16/candidates.json",
+          "bytes": 379140,
+          "sha256": "0bb5a0ad561cbdc259099d0c9a2148e823ffea451d3d9304a12ac25c0a395b2a"
+        },
+        {
+          "path": "mvp16/dependency-attempt.txt",
+          "bytes": 1702,
+          "sha256": "a0730da3e3d72fee7f0e4b69913f77576497a4c7cccd350cd2916f21008a8c05"
+        },
+        {
+          "path": "mvp16/development.json",
+          "bytes": 506725,
+          "sha256": "d33f9193493a181aeaf64f1dda050ae5493e4351c2eaba600951ed687bde8e91"
+        },
+        {
+          "path": "mvp16/frontend-desktop.png",
+          "bytes": 73855,
+          "sha256": "309d380362b5d37f11c76921485ac1f37261569ed9ffa4aacb470423750abb80"
+        },
+        {
+          "path": "mvp16/frontend-mobile.png",
+          "bytes": 49471,
+          "sha256": "8267a1870689a3b222bce3806dcd636a50b5e62abea485eb9e49091a3bcc2f52"
+        },
+        {
+          "path": "mvp16/frontend-test.json",
+          "bytes": 457,
+          "sha256": "fec2b2baad9847793e30fc0be7621e2ed68d87ab1ef7da3deb6f6b348719a883"
+        },
+        {
+          "path": "mvp16/gallery.json",
+          "bytes": 20778235,
+          "sha256": "577d2c820b13780e8d7ad3ebb12205af78a8d73aff9a942cc16b838a252cb42d"
+        },
+        {
+          "path": "mvp16/legacy-replay.json",
+          "bytes": 1221,
+          "sha256": "e65772e81f83f3d36cf47aa2c91629408a8bcfdc2a75be547e837fb959d320b1"
+        },
+        {
+          "path": "mvp16/legacy-run.txt",
+          "bytes": 1221,
+          "sha256": "e65772e81f83f3d36cf47aa2c91629408a8bcfdc2a75be547e837fb959d320b1"
+        },
+        {
+          "path": "mvp16/masks.npz",
+          "bytes": 17704,
+          "sha256": "5a6a426eb3cce8ff1babf0da419d813726ed8218b4d6ae5e46cec81ea2119b63"
+        },
+        {
+          "path": "mvp16/new-tests.txt",
+          "bytes": 99,
+          "sha256": "f345fa16496241628f80b69a3ee74da74d24feec7461082cf993b2295440bc95"
+        },
+        {
+          "path": "mvp16/regression.json",
+          "bytes": 253,
+          "sha256": "d799f2f6aedf1ae53452b3762deee9ee8d46087fda0bcfa862b7d339ea59a81c"
+        },
+        {
+          "path": "mvp16/summary.json",
+          "bytes": 8706,
+          "sha256": "d17ac2d243997b9e53f42f498c66afbe4e297e6347465a6a2525733009e7182d"
+        },
+        {
+          "path": "mvp16/tests.txt",
+          "bytes": 990,
+          "sha256": "54df8dfd83a2b08e363d98690e8d7e98b0249005cc32999032cfb6c8f611376d"
         }
       ]
     }

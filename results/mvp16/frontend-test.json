@@ -1,0 +1,14 @@
+{
+  "canvas_count": 25,
+  "samples": 10,
+  "initial_metrics": "IoU 76.13% \u00b7 defects 0 \u00b7 CD 63.51% \u00b7 strict false",
+  "updated_metrics": "IoU 63.97% \u00b7 defects 0 \u00b7 CD 68.82% \u00b7 strict false",
+  "film_note": "Black = cleared; white = 100 nm remaining",
+  "sensitivity_rows": 9,
+  "calibration_rows": 5,
+  "window_rows": 6,
+  "mobile_no_horizontal_overflow": true,
+  "page_errors": [],
+  "external_requests": [],
+  "passed": true
+}
